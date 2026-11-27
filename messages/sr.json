@@ -1,0 +1,366 @@
+{
+  "Metadata": {
+    "title": "Oslonac — besplatni razgovori sa psiholozima u Kragujevcu",
+    "description": "Oslonac povezuje ljude u Kragujevcu sa psiholozima koji volonterski nude besplatne seanse i grupne razgovore.",
+    "keywords": [
+      "psiholog Kragujevac",
+      "besplatna psihoterapija",
+      "besplatna seansa",
+      "psihološka podrška",
+      "grupna terapija",
+      "mentalno zdravlje",
+      "Oslonac"
+    ]
+  },
+  "Header": {
+    "demoConcept": "Demo koncept",
+    "mockData": "Podaci su izmišljeni",
+    "home": "Oslonac — početna",
+    "navLabel": "Glavna navigacija",
+    "nav": {
+      "psychologists": "Psiholozi",
+      "groups": "Grupe",
+      "volunteer": "Za psihologe",
+      "request": "Zatraži razgovor"
+    }
+  },
+  "BottomMenu": {
+    "ariaLabel": "Mobilni meni",
+    "home": "Početna",
+    "psychologists": "Psiholozi",
+    "request": "Razgovor",
+    "groups": "Grupe"
+  },
+  "Footer": {
+    "about": "Oslonac je inicijativa koja okuplja psihologe spremne da deo svog vremena poklone ljudima iz grada {city}. Bez cene, bez liste čekanja od šest meseci.",
+    "links": {
+      "psychologists": "Psiholozi",
+      "groups": "Grupni razgovori",
+      "volunteer": "Postani volonter"
+    },
+    "crisisTitle": "Ako ti je pomoć potrebna odmah",
+    "disclaimer": "Oslonac nije hitna služba i ne zamenjuje psihijatrijsku pomoć. U slučaju neposredne opasnosti pozovi 194 ili 112.",
+    "copyright": "© {year} Oslonac"
+  },
+  "CrisisHelp": {
+    "button": "Hitna pomoć",
+    "bannerText": "Ako si u krizi ili razmišljaš da sebi naudiš, ne čekaj termin — postoje linije koje odgovaraju odmah.",
+    "bannerAction": "Prikaži brojeve",
+    "title": "Pomoć odmah",
+    "close": "Zatvori",
+    "intro": "Oslonac zakazuje razgovore unapred. Ako ti je teško sada, pozovi neku od ovih besplatnih linija — tu su ljudi koji slušaju.",
+    "disclaimer": "Radno vreme linija može da se promeni. U slučaju neposredne opasnosti po život pozovi 194 (Hitna pomoć) ili 112.",
+    "lines": {
+      "suicide-prevention": {
+        "name": "Nacionalna linija za prevenciju samoubistva",
+        "description": "Besplatno, opcija 1"
+      },
+      "centar-srce": {
+        "name": "Centar Srce",
+        "description": "Emotivna podrška, besplatno"
+      },
+      "emergency": {
+        "name": "Hitna medicinska pomoć",
+        "description": "Neposredna opasnost"
+      }
+    }
+  },
+  "HowItWorks": {
+    "steps": {
+      "request": {
+        "title": "Pošalješ zahtev",
+        "text": "Izabereš teme, kada ti odgovara i kako da te kontaktiramo. Nadimak je sasvim dovoljan."
+      },
+      "offers": {
+        "title": "Psiholozi se javljaju",
+        "text": "Oni čije se iskustvo poklapa prihvataju zahtev i predlažu termine."
+      },
+      "choose": {
+        "title": "Ti biraš",
+        "text": "Uporediš ponude, pogledaš profile i izabereš osobu i termin koji ti prijaju."
+      },
+      "talk": {
+        "title": "Razgovarate",
+        "text": "Uživo u Kragujevcu ili online. Prvi razgovor je besplatan, kao i svaki sledeći preko Oslonca."
+      }
+    }
+  },
+  "Topics": {
+    "anxiety": "Anksioznost",
+    "stress": "Stres",
+    "relationships": "Partnerski odnosi",
+    "grief": "Gubitak i tuga",
+    "burnout": "Izgaranje",
+    "studies": "Studije i ispiti",
+    "family": "Porodica",
+    "self-esteem": "Samopouzdanje",
+    "loneliness": "Usamljenost",
+    "parenting": "Roditeljstvo"
+  },
+  "Filters": {
+    "topics": "Sa čim ti je potrebna podrška?",
+    "format": "Način razgovora",
+    "any": "Svejedno",
+    "online": "Online",
+    "inPerson": "Uživo"
+  },
+  "Psychologist": {
+    "format": {
+      "online": "Online",
+      "in-person": "Uživo"
+    },
+    "freeSlots": "{count, plural, one {# besplatan termin mesečno} few {# besplatna termina mesečno} other {# besplatnih termina mesečno}}"
+  },
+  "Catalog": {
+    "count": "{count, plural, =0 {Nema psihologa za ove filtere} one {# psiholog} few {# psihologa} other {# psihologa}}",
+    "empty": {
+      "title": "Niko se ne poklapa sa svim filterima",
+      "text": "Probaj sa manje tema ili izaberi „Svejedno“ za način razgovora.",
+      "reset": "Poništi filtere"
+    }
+  },
+  "RequestSummary": {
+    "topics": "Teme",
+    "format": "Način",
+    "anyFormat": "Svejedno",
+    "when": "Kada"
+  },
+  "DayParts": {
+    "morning": "Pre podne",
+    "afternoon": "Popodne",
+    "evening": "Uveče"
+  },
+  "Weekdays": {
+    "mon": "Pon",
+    "tue": "Uto",
+    "wed": "Sre",
+    "thu": "Čet",
+    "fri": "Pet",
+    "sat": "Sub",
+    "sun": "Ned"
+  },
+  "RequestForm": {
+    "steps": {
+      "label": "Koraci zahteva",
+      "topics": "Tema",
+      "availability": "Termin",
+      "contact": "Kontakt"
+    },
+    "titles": {
+      "topics": "O čemu bi voleo/la da pričaš?",
+      "availability": "Kada ti odgovara?",
+      "contact": "Kako da ti se javimo?"
+    },
+    "subtitles": {
+      "topics": "Izaberi do tri teme. Ne moraš ništa da objašnjavaš ako ne želiš.",
+      "availability": "Psiholozi će predložiti termine u okviru ovih dana i delova dana.",
+      "contact": "Poslednji korak. Kontakt vide samo psiholog kog izabereš."
+    },
+    "topics": {
+      "label": "Teme",
+      "hint": "Najviše tri."
+    },
+    "note": {
+      "label": "Nekoliko reči svojim rečima",
+      "hint": "Vide ga samo psiholozi koji prihvate zahtev.",
+      "placeholder": "npr. Poslednjih meseci teško spavam pred ispite…"
+    },
+    "optional": "nije obavezno",
+    "format": {
+      "label": "Način razgovora",
+      "hint": "„Svejedno“ ti daje više ponuda."
+    },
+    "weekdays": {
+      "label": "Dani"
+    },
+    "dayParts": {
+      "label": "Deo dana"
+    },
+    "privacy": "Ne tražimo ime i prezime, JMBG ni dijagnozu. Nadimak i jedan kontakt su dovoljni.",
+    "nickname": {
+      "label": "Nadimak",
+      "hint": "Tako će ti se psiholog obraćati.",
+      "placeholder": "npr. Maja"
+    },
+    "contact": {
+      "label": "Email ili telefon",
+      "hint": "Za potvrdu termina i podsetnik dan ranije.",
+      "placeholder": "ime@primer.rs ili 06x xxx xxxx"
+    },
+    "consent": "Razumem da Oslonac nije hitna služba i saglasan/na sam da psiholozi koji prihvate zahtev vide teme i poruku koju sam napisao/la.",
+    "errors": {
+      "topicsRequired": "Izaberi bar jednu temu.",
+      "dayPartsRequired": "Izaberi bar jedan deo dana.",
+      "weekdaysRequired": "Izaberi bar jedan dan.",
+      "nicknameRequired": "Upiši nadimak (bar 2 slova).",
+      "contactInvalid": "Upiši ispravan email ili broj telefona.",
+      "consentRequired": "Potrebna je tvoja saglasnost."
+    },
+    "back": "Nazad",
+    "next": "Dalje",
+    "submit": "Pošalji zahtev"
+  },
+  "ChooseOffer": {
+    "bestMatch": "Najbolje poklapanje",
+    "slotsLabel": "Termini koje predlaže {name}",
+    "viewProfile": "Pogledaj profil",
+    "confirm": "Potvrdi termin",
+    "pickSlot": "Izaberi jedan termin"
+  },
+  "ProposeGroupTopic": {
+    "open": "Predloži temu",
+    "title": "Nova tema za grupu",
+    "close": "Zatvori",
+    "intro": "Kada se skupi dovoljno zainteresovanih, neko od psihologa preuzima grupu i predlaže prvi susret.",
+    "fields": {
+      "title": "Naslov teme",
+      "titlePlaceholder": "npr. Anksioznost pred javni nastup",
+      "description": "Za koga je",
+      "descriptionPlaceholder": "npr. Za sve kojima je teško da govore pred drugima",
+      "category": "Oblast"
+    },
+    "optional": "nije obavezno",
+    "error": "Naslov treba da ima bar 3 slova.",
+    "submit": "Predloži temu"
+  },
+  "JoinGroupTopic": {
+    "join": "Zanima me",
+    "joined": "Prijavljen/a si"
+  },
+  "VolunteerSignup": {
+    "fields": {
+      "fullName": "Ime i prezime",
+      "email": "Email",
+      "license": "Broj licence / članstvo",
+      "licenseHint": "Proveravamo ručno pre aktiviranja profila.",
+      "slots": "Koliko besplatnih termina mesečno možeš da ponudiš?",
+      "topics": "Teme sa kojima radiš"
+    },
+    "error": "Popuni ime, email i broj licence.",
+    "sending": "Šaljem…",
+    "submit": "Pošalji prijavu",
+    "success": {
+      "title": "Hvala, {name}!",
+      "text": "Javićemo ti se u roku od nekoliko dana da proverimo podatke i aktiviramo profil."
+    }
+  },
+  "GroupTopic": {
+    "progressLabel": "Popunjenost grupe",
+    "interested": "{count} od {threshold} potrebnih",
+    "facilitator": "Grupu vodi",
+    "firstMeeting": "Prvi susret: {date}",
+    "status": {
+      "gathering": "Skupljamo zainteresovane",
+      "forming": "Grupa se formira",
+      "scheduled": "Zakazano"
+    }
+  },
+  "GroupBoard": {
+    "filterLabel": "Filter grupa",
+    "filters": {
+      "all": "Sve",
+      "gathering": "Skupljaju se",
+      "active": "Aktivne"
+    }
+  },
+  "Hero": {
+    "eyebrow": "Besplatno · {city}",
+    "title": "Kada je teško, <em>ne moraš sam/a.</em>",
+    "lead": "Psiholozi iz Kragujevca poklanjaju deo svog vremena. Pošalji zahtev, oni ti predlože termine, a ti biraš sa kim ćeš razgovarati.",
+    "primary": "Zatraži razgovor",
+    "secondary": "Grupni razgovori",
+    "note": "Bez cene. Bez imena i prezimena. Bez liste čekanja."
+  },
+  "Stats": {
+    "psychologists": "psihologa volontera",
+    "slots": "besplatnih termina mesečno",
+    "sessions": "održanih razgovora"
+  },
+  "RequestFlow": {
+    "waiting": {
+      "title": "Zahtev je poslat",
+      "text": "Psiholozi čije se teme poklapaju upravo ga čitaju. Obično se javljaju u roku od jednog dana — u demo verziji za par sekundi."
+    },
+    "confirmed": {
+      "title": "Vidimo se, {name}",
+      "text": "Termin je potvrđen. Psiholog je dobio obaveštenje i tvoj kontakt.",
+      "tips": {
+        "reminder": "Dan pre razgovora stiže ti podsetnik.",
+        "cancel": "Ako ne možeš da dođeš, otkaži bar 24h ranije — termin će dobiti neko drugi.",
+        "free": "Razgovor je besplatan. Niko ne sme da ti traži novac preko Oslonca."
+      },
+      "restart": "Pošalji novi zahtev"
+    },
+    "offers": {
+      "eyebrow": "Stigle su ponude",
+      "title": "{count, plural, =0 {Još nema ponuda} one {# psiholog se javio} few {# psihologa su se javila} other {# psihologa se javilo}}",
+      "text": "Izaberi jedan termin. Ostali psiholozi će biti obavešteni da je zahtev preuzet.",
+      "emptyTitle": "Trenutno niko ne može da prihvati",
+      "emptyText": "Probaj sa više dana, drugim delom dana ili „Svejedno“ za način razgovora.",
+      "edit": "Izmeni zahtev"
+    }
+  },
+  "HomePage": {
+    "how": {
+      "eyebrow": "Kako funkcioniše",
+      "title": "Četiri koraka do prvog razgovora",
+      "text": "Ti postavljaš okvir, psiholozi se prilagođavaju. Ne moraš da zoveš nikoga ni da objašnjavaš preko telefona."
+    },
+    "people": {
+      "eyebrow": "Ljudi iza Oslonca",
+      "title": "Psiholozi koji poklanjaju svoje vreme",
+      "all": "Svi psiholozi"
+    },
+    "groups": {
+      "eyebrow": "Grupni razgovori",
+      "title": "Ponekad pomaže čuti da nisi jedini/a",
+      "text": "Predloži temu ili se pridruži postojećoj. Grupa se formira kada se skupi dovoljno ljudi.",
+      "all": "Sve teme"
+    }
+  },
+  "PsychologistsPage": {
+    "eyebrow": "Psiholozi",
+    "title": "Upoznaj ljude sa kojima možeš da razgovaraš",
+    "text": "Svi su licencirani ili pod supervizijom i deo svog vremena nude besplatno. Ne moraš nikoga da biraš unapred — dovoljno je da pošalješ zahtev."
+  },
+  "PsychologistPage": {
+    "back": "Svi psiholozi",
+    "firstSession": "Kako izgleda prvi razgovor",
+    "facts": {
+      "since": "Radi sa klijentima od {year}.",
+      "groupsYes": "Vodi i grupne razgovore",
+      "groupsNo": "Samo individualni razgovori"
+    },
+    "cta": {
+      "title": "Želiš da razgovaraš?",
+      "text": "Pošalji zahtev sa temama — ako je {name} slobodan/na, videćeš ponudu među prvima.",
+      "button": "Zatraži razgovor"
+    }
+  },
+  "RequestSessionPage": {
+    "eyebrow": "Zahtev za razgovor",
+    "title": "Napiši šta ti treba, mi nalazimo ko može",
+    "text": "Traje oko dva minuta. Psiholozi kojima se tema poklapa javljaju se sa predlogom termina."
+  },
+  "GroupTherapyPage": {
+    "eyebrow": "Grupni razgovori",
+    "title": "Teme koje predlažete vi",
+    "text": "Klikni „Zanima me“ na temama koje su ti bliske. Kada se skupi {count} ljudi, neko od psihologa preuzima grupu i zakazuje prvi susret."
+  },
+  "VolunteerPage": {
+    "eyebrow": "Za psihologe",
+    "title": "Pokloni sat vremena mesečno",
+    "text": "Ti određuješ koliko termina nudiš i koje zahteve prihvataš. Oslonac brine o zakazivanju, podsetnicima i otkazivanjima.",
+    "perks": {
+      "time": "Sam/a biraš broj termina — već dva mesečno mnogo znače.",
+      "supervision": "Mesečna intervizija sa drugim volonterima.",
+      "visibility": "Profil vidljiv ljudima iz grada koji traže podršku.",
+      "community": "Zajednica psihologa koja deli iskustva i slučajeve (anonimno)."
+    }
+  },
+  "NotFound": {
+    "title": "Ova stranica ne postoji",
+    "text": "Možda je link zastareo. Vrati se na početnu i probaj ponovo.",
+    "home": "Na početnu"
+  }
+}

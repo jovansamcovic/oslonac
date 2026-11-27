@@ -1,0 +1,366 @@
+{
+  "Metadata": {
+    "title": "Oslonac — free sessions with psychologists in Kragujevac",
+    "description": "Oslonac connects people in Kragujevac with psychologists who volunteer free individual and group sessions.",
+    "keywords": [
+      "psychologist Kragujevac",
+      "free therapy",
+      "free session",
+      "psychological support",
+      "group therapy",
+      "mental health",
+      "Oslonac"
+    ]
+  },
+  "Header": {
+    "demoConcept": "Demo concept",
+    "mockData": "Data is fictional",
+    "home": "Oslonac — home",
+    "navLabel": "Main navigation",
+    "nav": {
+      "psychologists": "Psychologists",
+      "groups": "Groups",
+      "volunteer": "For psychologists",
+      "request": "Request a session"
+    }
+  },
+  "BottomMenu": {
+    "ariaLabel": "Mobile menu",
+    "home": "Home",
+    "psychologists": "People",
+    "request": "Session",
+    "groups": "Groups"
+  },
+  "Footer": {
+    "about": "Oslonac is an initiative bringing together psychologists willing to give part of their time to people in {city}. No fees, no six-month waiting list.",
+    "links": {
+      "psychologists": "Psychologists",
+      "groups": "Group sessions",
+      "volunteer": "Become a volunteer"
+    },
+    "crisisTitle": "If you need help right now",
+    "disclaimer": "Oslonac is not an emergency service and does not replace psychiatric care. In immediate danger, call 194 or 112.",
+    "copyright": "© {year} Oslonac"
+  },
+  "CrisisHelp": {
+    "button": "Urgent help",
+    "bannerText": "If you're in crisis or thinking about hurting yourself, don't wait for an appointment — there are lines that answer right away.",
+    "bannerAction": "Show numbers",
+    "title": "Help right now",
+    "close": "Close",
+    "intro": "Oslonac schedules sessions in advance. If things are hard right now, call one of these free lines — there are people there who listen.",
+    "disclaimer": "Line hours may change. If a life is in immediate danger, call 194 (Ambulance) or 112.",
+    "lines": {
+      "suicide-prevention": {
+        "name": "National suicide prevention line",
+        "description": "Free, option 1"
+      },
+      "centar-srce": {
+        "name": "Centar Srce",
+        "description": "Emotional support, free"
+      },
+      "emergency": {
+        "name": "Ambulance",
+        "description": "Immediate danger"
+      }
+    }
+  },
+  "HowItWorks": {
+    "steps": {
+      "request": {
+        "title": "You send a request",
+        "text": "Pick topics, when suits you and how to reach you. A nickname is enough."
+      },
+      "offers": {
+        "title": "Psychologists respond",
+        "text": "Those whose experience matches accept the request and propose time slots."
+      },
+      "choose": {
+        "title": "You choose",
+        "text": "Compare offers, look at profiles and pick the person and slot that feel right."
+      },
+      "talk": {
+        "title": "You talk",
+        "text": "In person in Kragujevac or online. The first session is free, and so is every one after it through Oslonac."
+      }
+    }
+  },
+  "Topics": {
+    "anxiety": "Anxiety",
+    "stress": "Stress",
+    "relationships": "Relationships",
+    "grief": "Loss & grief",
+    "burnout": "Burnout",
+    "studies": "Studies & exams",
+    "family": "Family",
+    "self-esteem": "Self-esteem",
+    "loneliness": "Loneliness",
+    "parenting": "Parenting"
+  },
+  "Filters": {
+    "topics": "What would you like support with?",
+    "format": "Session format",
+    "any": "Any",
+    "online": "Online",
+    "inPerson": "In person"
+  },
+  "Psychologist": {
+    "format": {
+      "online": "Online",
+      "in-person": "In person"
+    },
+    "freeSlots": "{count, plural, one {# free slot per month} other {# free slots per month}}"
+  },
+  "Catalog": {
+    "count": "{count, plural, =0 {No psychologists match} one {# psychologist} other {# psychologists}}",
+    "empty": {
+      "title": "Nobody matches all filters",
+      "text": "Try fewer topics or choose “Any” for the format.",
+      "reset": "Reset filters"
+    }
+  },
+  "RequestSummary": {
+    "topics": "Topics",
+    "format": "Format",
+    "anyFormat": "Any",
+    "when": "When"
+  },
+  "DayParts": {
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening"
+  },
+  "Weekdays": {
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun"
+  },
+  "RequestForm": {
+    "steps": {
+      "label": "Request steps",
+      "topics": "Topic",
+      "availability": "Time",
+      "contact": "Contact"
+    },
+    "titles": {
+      "topics": "What would you like to talk about?",
+      "availability": "When works for you?",
+      "contact": "How should we reach you?"
+    },
+    "subtitles": {
+      "topics": "Pick up to three topics. You don't have to explain anything if you'd rather not.",
+      "availability": "Psychologists will propose slots within these days and times.",
+      "contact": "Last step. Only the psychologist you choose sees your contact."
+    },
+    "topics": {
+      "label": "Topics",
+      "hint": "Up to three."
+    },
+    "note": {
+      "label": "A few words in your own words",
+      "hint": "Only psychologists who accept the request see this.",
+      "placeholder": "e.g. For the past few months I can barely sleep before exams…"
+    },
+    "optional": "optional",
+    "format": {
+      "label": "Session format",
+      "hint": "“Any” gets you more offers."
+    },
+    "weekdays": {
+      "label": "Days"
+    },
+    "dayParts": {
+      "label": "Time of day"
+    },
+    "privacy": "We don't ask for your full name, ID number or diagnosis. A nickname and one contact are enough.",
+    "nickname": {
+      "label": "Nickname",
+      "hint": "This is how the psychologist will address you.",
+      "placeholder": "e.g. Maya"
+    },
+    "contact": {
+      "label": "Email or phone",
+      "hint": "For confirming the slot and a reminder the day before.",
+      "placeholder": "name@example.com or +381…"
+    },
+    "consent": "I understand Oslonac is not an emergency service, and I agree that psychologists who accept the request can see my topics and message.",
+    "errors": {
+      "topicsRequired": "Pick at least one topic.",
+      "dayPartsRequired": "Pick at least one time of day.",
+      "weekdaysRequired": "Pick at least one day.",
+      "nicknameRequired": "Enter a nickname (at least 2 letters).",
+      "contactInvalid": "Enter a valid email or phone number.",
+      "consentRequired": "Your consent is required."
+    },
+    "back": "Back",
+    "next": "Next",
+    "submit": "Send request"
+  },
+  "ChooseOffer": {
+    "bestMatch": "Best match",
+    "slotsLabel": "Slots proposed by {name}",
+    "viewProfile": "View profile",
+    "confirm": "Confirm slot",
+    "pickSlot": "Pick one slot"
+  },
+  "ProposeGroupTopic": {
+    "open": "Suggest a topic",
+    "title": "New group topic",
+    "close": "Close",
+    "intro": "Once enough people are interested, a psychologist takes on the group and proposes a first meeting.",
+    "fields": {
+      "title": "Topic title",
+      "titlePlaceholder": "e.g. Public speaking anxiety",
+      "description": "Who it's for",
+      "descriptionPlaceholder": "e.g. Anyone who finds it hard to speak in front of others",
+      "category": "Area"
+    },
+    "optional": "optional",
+    "error": "The title needs at least 3 letters.",
+    "submit": "Suggest topic"
+  },
+  "JoinGroupTopic": {
+    "join": "I'm interested",
+    "joined": "You're in"
+  },
+  "VolunteerSignup": {
+    "fields": {
+      "fullName": "Full name",
+      "email": "Email",
+      "license": "License / membership number",
+      "licenseHint": "We verify it manually before activating your profile.",
+      "slots": "How many free slots per month can you offer?",
+      "topics": "Topics you work with"
+    },
+    "error": "Fill in your name, email and license number.",
+    "sending": "Sending…",
+    "submit": "Send application",
+    "success": {
+      "title": "Thank you, {name}!",
+      "text": "We'll get in touch within a few days to verify your details and activate your profile."
+    }
+  },
+  "GroupTopic": {
+    "progressLabel": "Group fill level",
+    "interested": "{count} of {threshold} needed",
+    "facilitator": "Led by",
+    "firstMeeting": "First meeting: {date}",
+    "status": {
+      "gathering": "Gathering interest",
+      "forming": "Group forming",
+      "scheduled": "Scheduled"
+    }
+  },
+  "GroupBoard": {
+    "filterLabel": "Group filter",
+    "filters": {
+      "all": "All",
+      "gathering": "Gathering",
+      "active": "Active"
+    }
+  },
+  "Hero": {
+    "eyebrow": "Free · {city}",
+    "title": "When things are hard, <em>you don't have to go it alone.</em>",
+    "lead": "Psychologists from Kragujevac give part of their time. Send a request, they propose slots, and you choose who to talk to.",
+    "primary": "Request a session",
+    "secondary": "Group sessions",
+    "note": "No fee. No full name. No waiting list."
+  },
+  "Stats": {
+    "psychologists": "volunteer psychologists",
+    "slots": "free slots per month",
+    "sessions": "sessions held"
+  },
+  "RequestFlow": {
+    "waiting": {
+      "title": "Request sent",
+      "text": "Psychologists whose topics match are reading it now. They usually respond within a day — in the demo, within seconds."
+    },
+    "confirmed": {
+      "title": "See you soon, {name}",
+      "text": "Your slot is confirmed. The psychologist has been notified and received your contact.",
+      "tips": {
+        "reminder": "You'll get a reminder the day before.",
+        "cancel": "If you can't make it, cancel at least 24h ahead — someone else will get the slot.",
+        "free": "The session is free. No one may ask you for money through Oslonac."
+      },
+      "restart": "Send a new request"
+    },
+    "offers": {
+      "eyebrow": "Offers have arrived",
+      "title": "{count, plural, =0 {No offers yet} one {# psychologist responded} other {# psychologists responded}}",
+      "text": "Pick one slot. The other psychologists will be told the request has been taken.",
+      "emptyTitle": "Nobody can accept right now",
+      "emptyText": "Try more days, another time of day, or “Any” for the format.",
+      "edit": "Edit request"
+    }
+  },
+  "HomePage": {
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Four steps to your first session",
+      "text": "You set the frame, psychologists adapt. No need to call anyone or explain things over the phone."
+    },
+    "people": {
+      "eyebrow": "The people behind Oslonac",
+      "title": "Psychologists who give their time",
+      "all": "All psychologists"
+    },
+    "groups": {
+      "eyebrow": "Group sessions",
+      "title": "Sometimes it helps to hear you're not the only one",
+      "text": "Suggest a topic or join an existing one. A group forms once enough people sign up.",
+      "all": "All topics"
+    }
+  },
+  "PsychologistsPage": {
+    "eyebrow": "Psychologists",
+    "title": "Meet the people you can talk to",
+    "text": "All are licensed or under supervision and offer part of their time for free. You don't have to pick anyone in advance — just send a request."
+  },
+  "PsychologistPage": {
+    "back": "All psychologists",
+    "firstSession": "What the first session looks like",
+    "facts": {
+      "since": "Working with clients since {year}.",
+      "groupsYes": "Also leads group sessions",
+      "groupsNo": "Individual sessions only"
+    },
+    "cta": {
+      "title": "Want to talk?",
+      "text": "Send a request with your topics — if {name} is available, you'll see their offer among the first.",
+      "button": "Request a session"
+    }
+  },
+  "RequestSessionPage": {
+    "eyebrow": "Session request",
+    "title": "Tell us what you need, we'll find who can help",
+    "text": "Takes about two minutes. Psychologists whose topics match will respond with proposed slots."
+  },
+  "GroupTherapyPage": {
+    "eyebrow": "Group sessions",
+    "title": "Topics suggested by you",
+    "text": "Tap “I'm interested” on topics close to you. Once {count} people join, a psychologist takes on the group and schedules the first meeting."
+  },
+  "VolunteerPage": {
+    "eyebrow": "For psychologists",
+    "title": "Give one hour a month",
+    "text": "You decide how many slots you offer and which requests you accept. Oslonac handles scheduling, reminders and cancellations.",
+    "perks": {
+      "time": "You choose the number of slots — even two a month make a difference.",
+      "supervision": "Monthly intervision with other volunteers.",
+      "visibility": "A profile visible to people in the city looking for support.",
+      "community": "A community of psychologists sharing experience and cases (anonymously)."
+    }
+  },
+  "NotFound": {
+    "title": "This page doesn't exist",
+    "text": "The link may be outdated. Go back home and try again.",
+    "home": "Go home"
+  }
+}
