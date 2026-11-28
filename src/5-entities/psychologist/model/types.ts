@@ -24,7 +24,16 @@ export type Psychologist = {
   languages: string[];
   /** Koliko besplatnih termina mesečno nudi */
   freeSlotsPerMonth: number;
+  /** Broj održanih BESPLATNIH seansi preko Oslonca — iz njega se računa rang (vidi model/rank.ts) */
   sessionsHeld: number;
+  /** Priložio/la dokaz o diplomi i licenci (ili superviziji) i Oslonac ga je proverio */
+  verified: boolean;
+  /** Cena plaćene seanse (50 min) u dinarima */
+  pricePerSession: number;
+  /** Kontakt koji se štampa na vaučeru. TODO(BE): pravi podaci iz profila psihologa */
+  phone: string;
+  /** Adresa ordinacije (za vaučer i uživo seanse) */
+  address?: string;
   /** Godina od kada radi sa klijentima */
   practicingSince: number;
   /** Gde prima uživo (ako prima) */

@@ -31,7 +31,12 @@ U Next 16 se `middleware.ts` zove `proxy.ts`. Pored i18n rutiranja, upisuje user
 ```
 app/                    Next rute (tanke: učitavaju podatke, renderuju stranicu iz src/2-pages)
   [locale]/
-    page.tsx            /sr               početna
+    page.tsx            /sr               početna = feed (objave, događaji, grupe, vežbe, podsetnici)
+    zakazi/             /sr/zakazi        izbor: besplatna / plaćena / poklon seansa
+    placena-seansa/     /sr/placena-seansa  lista terapeuta sa cenom + izbor termina
+    pokloni-seansu/     /sr/pokloni-seansu  izbor terapeuta bez termina → /uplata?kod= → /vaucer?kod=
+    obavestenja/        /sr/obavestenja   obaveštenja (+ potvrda dolaska dan ranije)
+    profil/             /sr/profil        aktivan zahtev, predlozi termina, termini, vaučeri, prijave
     psiholozi/          /sr/psiholozi     katalog + /[slug] profil
     zatrazi-seansu/     /sr/zatrazi-seansu?teme=anxiety,stress
     grupe/              /sr/grupe
@@ -64,6 +69,19 @@ Pravila:
 - Svaki slice ima javni API u `index.ts`; spolja se uvozi samo odatle.
 - Unutar slice-a: `facade/` (glavna komponenta, kao u referentnom projektu), `ui/`, `hooks/`, `model/`, `mock/`, `types/`.
 - U `shared/ui` važi atomic design: atom ne zna za molekul, molekul ne zna za organizam.
+
+## Redizajn (novembar 2026)
+
+- Na vrhu je traka sponzora koja se ne skroluje (`5-entities/sponsor`, bira se preko `NEXT_PUBLIC_SPONSOR`). U headeru su brzo dugme „Zakaži“ i zvonce za obaveštenja.
+- Donji meni ima tri stavke: Početna · Zakaži · Profil.
+- Na početnoj je feed (`5-entities/feed-item`, `3-widgets/home-feed`), sa filterom Sve / Objave / Događaji / Grupe / Vežbe. Opis objave se otvara na „… više“.
+- **Besplatna seansa:** posle slanja zahteva prikazuje se potvrda „zahtev je poslat“. Aktivan zahtev i predlozi termina prate se na profilu; u demo verziji predlozi stižu posle oko 12 s.
+- **Plaćena seansa:** lista terapeuta sa cenom i izbor termina u bottom sheet-u (`4-features/book-paid-session`).
+- **Pokloni seansu:** biraš terapeuta (bez termina), broj seansi i posvetu, zatim dobijaš podatke za uplatu. Posle uplate dobijaš vaučer dizajniran kao papirna karta (`5-entities/voucher`).
+- **Verifikacija i rang:** `verified` i `sessionsHeld` (broj besplatnih seansi) prikazuju se pored svake objave. Rang je Bronza 10+, Srebro 25+, Zlato 50+, Platina 100+ (`5-entities/psychologist/model/rank.ts`). Na profilu terapeuta je stiker pehara sa napretkom do sledećeg ranga.
+- Demo stanje (zahtev, termini, vaučeri, prijave, urađene vežbe) čuva se u `localStorage` (`6-shared/lib/storage.ts`).
+
+**Pre objave popuniti:** `PAYMENT_DETAILS` u `6-shared/config/site.ts` (pravno lice, račun), telefone i adrese terapeuta u mock podacima, pravi IPS QR kod. Za sponzora su potrebni ugovor i logo.
 
 ## Gde ide backend
 

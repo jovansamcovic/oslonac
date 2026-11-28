@@ -15,3 +15,16 @@ export const CRISIS_LINES = [
 ] as const;
 
 export type CrisisLineId = (typeof CRISIS_LINES)[number]["id"];
+
+/**
+ * Podaci za uplatu poklon-seansi. TODO: upisati pravo pravno lice i račun
+ * (proveriti sa knjigovođom ko je primalac i ko izdaje račun).
+ */
+export const PAYMENT_DETAILS = {
+  recipient: "Oslonac [PRAVNO LICE]",
+  account: "[BROJ RAČUNA]",
+  model: "97",
+} as const;
+
+/** Koliko meseci važi poklon vaučer. */
+export const VOUCHER_VALIDITY_MONTHS = 6;

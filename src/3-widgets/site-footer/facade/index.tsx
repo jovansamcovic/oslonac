@@ -31,7 +31,7 @@ export function SiteFooter() {
       </PageContainer>
       <PageContainer size="wide" className="mt-10 flex flex-col gap-2 border-t border-[var(--line)] pt-6 text-xs leading-relaxed text-[var(--teal)]/55 sm:flex-row sm:justify-between">
         <p className="max-w-2xl">{t("disclaimer")}</p>
-        <p className="shrink-0">{t("copyright", { year })}</p>
+        <p className="shrink-0">{t("demo")} · {t("copyright", { year })}</p>
       </PageContainer>
     </footer>
   );

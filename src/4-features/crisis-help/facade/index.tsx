@@ -10,8 +10,8 @@ import { Sheet } from "@/src/6-shared/ui";
 import { CrisisLines } from "../ui/crisis-lines";
 
 type CrisisHelpProps = {
-  /** "button" — malo dugme u headeru; "banner" — traka sa tekstom */
-  variant?: "button" | "banner";
+  /** "button" — malo dugme sa tekstom; "icon" — samo ikonica (header); "banner" — traka sa tekstom */
+  variant?: "button" | "icon" | "banner";
   className?: string;
 };
 
@@ -22,7 +22,20 @@ export function CrisisHelp({ variant = "button", className }: CrisisHelpProps) {
 
   return (
     <>
-      {variant === "button" ? (
+      {variant === "icon" ? (
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
+          aria-haspopup="dialog"
+          aria-label={t("button")}
+          className={cn(
+            "grid size-11 place-items-center rounded-full text-[var(--clay-deep)] transition-colors hover:bg-[var(--clay-soft)]",
+            className,
+          )}
+        >
+          <LifeBuoy className="size-5" aria-hidden="true" />
+        </button>
+      ) : variant === "button" ? (
         <button
           type="button"
           onClick={() => setOpen(true)}

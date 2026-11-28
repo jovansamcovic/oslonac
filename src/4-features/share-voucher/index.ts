@@ -1,0 +1,1 @@
+export { ShareVoucher } from "./facade";

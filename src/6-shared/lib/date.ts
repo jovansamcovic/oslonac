@@ -14,3 +14,23 @@ export function useFormatDate() {
   const locale = useLocale();
   return (value: string | Date, options: Intl.DateTimeFormatOptions) => formatDate(value, locale, options);
 }
+
+const RELATIVE_STEPS: [Intl.RelativeTimeFormatUnit, number][] = [
+  ["minute", 60],
+  ["hour", 24],
+  ["day", 7],
+  ["week", 4.35],
+  ["month", 12],
+  ["year", Infinity],
+];
+
+/** „pre 5 minuta“ / „5 minutes ago“ */
+export function formatRelative(value: string | Date, locale: string, now: Date = new Date()) {
+  let amount = (new Date(value).getTime() - now.getTime()) / 60_000;
+  const rtf = new Intl.RelativeTimeFormat(INTL_LOCALE[locale] ?? locale, { numeric: "auto" });
+  for (const [unit, size] of RELATIVE_STEPS) {
+    if (Math.abs(amount) < size) return rtf.format(Math.round(amount), unit);
+    amount /= size;
+  }
+  return rtf.format(Math.round(amount), "year");
+}

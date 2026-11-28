@@ -22,14 +22,19 @@
       "groups": "Groups",
       "volunteer": "For psychologists",
       "request": "Request a session"
-    }
+    },
+    "notifications": "Notifications",
+    "notificationsUnread": "Notifications (new)",
+    "schedule": "Book"
   },
   "BottomMenu": {
     "ariaLabel": "Mobile menu",
     "home": "Home",
     "psychologists": "People",
     "request": "Session",
-    "groups": "Groups"
+    "groups": "Groups",
+    "schedule": "Book",
+    "profile": "Profile"
   },
   "Footer": {
     "about": "Oslonac is an initiative bringing together psychologists willing to give part of their time to people in {city}. No fees, no six-month waiting list.",
@@ -40,7 +45,8 @@
     },
     "crisisTitle": "If you need help right now",
     "disclaimer": "Oslonac is not an emergency service and does not replace psychiatric care. In immediate danger, call 194 or 112.",
-    "copyright": "© {year} Oslonac"
+    "copyright": "© {year} Oslonac",
+    "demo": "Demo concept · all data is made up"
   },
   "CrisisHelp": {
     "button": "Urgent help",
@@ -109,7 +115,10 @@
       "online": "Online",
       "in-person": "In person"
     },
-    "freeSlots": "{count, plural, one {# free slot per month} other {# free slots per month}}"
+    "freeSlots": "{count, plural, one {# free slot per month} other {# free slots per month}}",
+    "verified": "Verified profile",
+    "verifiedLong": "Verified · degree and licence provided",
+    "notVerified": "Licence proof not provided yet"
   },
   "Catalog": {
     "count": "{count, plural, =0 {No psychologists match} one {# psychologist} other {# psychologists}}",
@@ -298,6 +307,13 @@
       "emptyTitle": "Nobody can accept right now",
       "emptyText": "Try more days, another time of day, or “Any” for the format.",
       "edit": "Edit request"
+    },
+    "sent": {
+      "title": "Request sent",
+      "text": "We're waiting for a psychologist whose experience matches your topics. You'll get a notification as soon as a time is suggested.",
+      "profileHint": "Track your request and suggested times on your profile.",
+      "toProfile": "View on profile",
+      "toHome": "Back to home"
     }
   },
   "HomePage": {
@@ -316,7 +332,8 @@
       "title": "Sometimes it helps to hear you're not the only one",
       "text": "Suggest a topic or join an existing one. A group forms once enough people sign up.",
       "all": "All topics"
-    }
+    },
+    "title": "Oslonac — posts, events and groups from Kragujevac psychologists"
   },
   "PsychologistsPage": {
     "eyebrow": "Psychologists",
@@ -335,7 +352,12 @@
       "title": "Want to talk?",
       "text": "Send a request with your topics — if {name} is available, you'll see their offer among the first.",
       "button": "Request a session"
-    }
+    },
+    "paid": {
+      "title": "Paid session",
+      "text": "{price} · 50 min · confirmed right away"
+    },
+    "gift": "Gift a session with {name}"
   },
   "RequestSessionPage": {
     "eyebrow": "Session request",
@@ -362,5 +384,251 @@
     "title": "This page doesn't exist",
     "text": "The link may be outdated. Go back home and try again.",
     "home": "Go home"
+  },
+  "Sponsor": {
+    "label": "Sponsor",
+    "aria": "Sponsor: {name}"
+  },
+  "Rank": {
+    "aria": "{rank} rank: {count} free sessions",
+    "levels": {
+      "bronze": "Bronze",
+      "silver": "Silver",
+      "gold": "Gold",
+      "platinum": "Platinum"
+    },
+    "held": "{count, plural, one {free session held} other {free sessions held}}",
+    "none": "No rank yet — the first level starts at 10 sessions",
+    "toNext": "{count} more to {rank}"
+  },
+  "Feed": {
+    "kinds": {
+      "post": "Post",
+      "event": "Event",
+      "group": "Group",
+      "exercise": "Exercise",
+      "reminder": "Reminder"
+    },
+    "exerciseKicker": "Exercise for this week",
+    "reminderKicker": "Reminder for today",
+    "free": "Free",
+    "pricePer": "{price} per meeting",
+    "spots": "{left, plural, one {# spot left} other {# spots left}} of {total}",
+    "meetings": "{count, plural, one {# meeting} other {# meetings}}",
+    "more": "more",
+    "empty": "Nothing here yet.",
+    "filters": {
+      "label": "Show",
+      "all": "All",
+      "posts": "Posts",
+      "events": "Events",
+      "groups": "Groups",
+      "exercises": "Exercises"
+    }
+  },
+  "RegisterInterest": {
+    "event": "Sign up",
+    "group": "Join",
+    "registered": "You're signed up",
+    "full": "Full"
+  },
+  "MarkExerciseDone": {
+    "mark": "Mark as done",
+    "done": "Done"
+  },
+  "ConfirmAttendance": {
+    "yes": "I'm coming",
+    "no": "I can't",
+    "confirmed": "Confirmed, see you there.",
+    "released": "The slot was released for someone else.",
+    "undo": "Undo"
+  },
+  "GiftForm": {
+    "choose": "Who should the session be with?",
+    "perSession": "per session",
+    "sessions": "Number of sessions",
+    "less": "Fewer",
+    "more": "More",
+    "dedication": "Note on the voucher",
+    "optional": "optional",
+    "dedicationHint": "Printed on the voucher. Don't write anything the person wouldn't want others to see.",
+    "dedicationPlaceholder": "e.g. For Maja, so she has someone to listen",
+    "submit": "Continue to payment · {total}"
+  },
+  "GiftPayment": {
+    "paid": "I've paid",
+    "later": "I'll pay later",
+    "notFoundTitle": "We can't find this gift",
+    "notFoundText": "Vouchers are stored on the device they were created on. Create a new one or open the link on that device.",
+    "start": "Gift a session",
+    "summary": "{count, plural, one {# session} other {# sessions}} with {name}. The voucher arrives as soon as the payment is recorded.",
+    "qrLabel": "IPS QR code for payment",
+    "qrTitle": "Pay by scanning",
+    "qrText": "Open your bank app and scan the IPS QR code — the details fill in automatically.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "fields": {
+      "recipient": "Recipient",
+      "account": "Account",
+      "amount": "Amount",
+      "model": "Model",
+      "reference": "Reference number",
+      "purpose": "Payment purpose"
+    },
+    "note": "Make sure to enter the reference number — that's how we match the payment to your voucher. In the demo the voucher is issued immediately.",
+    "openVoucher": "Open voucher"
+  },
+  "ShareVoucher": {
+    "title": "Gift session",
+    "message": "I'm gifting you a session with {name} through Oslonac. Voucher code: {code}",
+    "share": "Share voucher",
+    "copied": "Text copied",
+    "print": "Print / PDF"
+  },
+  "BookPaid": {
+    "open": "Book",
+    "title": "Pick a time",
+    "doneTitle": "Session booked",
+    "close": "Close",
+    "doneText": "You booked a session with {name}. A reminder arrives the day before, and you'll find it on your profile.",
+    "toProfile": "Go to profile",
+    "slots": "Available times",
+    "note": "Payment: on site or as the therapist instructs. Free cancellation up to 24h before.",
+    "confirm": "Confirm · {price}",
+    "pick": "Pick a time"
+  },
+  "Booking": {
+    "paid": "Paid",
+    "free": "Free"
+  },
+  "Voucher": {
+    "ariaLabel": "Gift voucher for a session with {name}",
+    "kicker": "Gift session",
+    "title": "{count, plural, one {Voucher for one session} other {Voucher for # sessions}}",
+    "address": "Address",
+    "onlineOnly": "Online only",
+    "phone": "Phone",
+    "duration": "Length",
+    "durationValue": "50 min · {formats}",
+    "validUntil": "Valid until",
+    "code": "Voucher code",
+    "sessions": "{count, plural, one {# session} other {# sessions}}",
+    "barcode": "Voucher barcode",
+    "howTo": "How to use it",
+    "steps": {
+      "contact": "Call {name} or message through Oslonac.",
+      "code": "Say you have a voucher and share the code.",
+      "book": "Agree on a time directly. Nothing to pay on site."
+    },
+    "notFoundTitle": "We can't find this voucher",
+    "notFoundText": "Vouchers are stored on the device they were bought on.",
+    "start": "Gift a session",
+    "awaitingTitle": "Waiting for payment",
+    "awaitingText": "The voucher is issued as soon as the payment is recorded.",
+    "toPayment": "Payment details"
+  },
+  "ScheduleOptions": {
+    "free": {
+      "badge": "Free",
+      "title": "Free session",
+      "text": "Send a request in two minutes. Volunteer psychologists suggest a time, and you choose who to talk to."
+    },
+    "paid": {
+      "badge": "Paid",
+      "title": "Paid session",
+      "text": "Pick a therapist from the list, see the price and open slots, and book right away."
+    },
+    "gift": {
+      "badge": "Gift",
+      "title": "Gift a session",
+      "text": "Pay for a session with a therapist of your choice and get a voucher to give away."
+    }
+  },
+  "PaidCatalog": {
+    "next": "Next available:",
+    "filter": "Filter by topic",
+    "all": "All",
+    "duration": "50 min"
+  },
+  "Notifications": {
+    "sent": {
+      "title": "Request sent.",
+      "body": "We're waiting for a psychologist whose experience matches your topics.",
+      "action": "View request"
+    },
+    "offer": {
+      "body": "{count, plural, one {accepted your request and suggested a time.} other {and others accepted your request — # suggestions arrived.}}",
+      "action": "Pick a time"
+    },
+    "voucher": {
+      "title": "Your voucher is ready.",
+      "body": "Payment for the gift session with {name} was received.",
+      "action": "Open voucher"
+    },
+    "markAll": "Mark all as read",
+    "groups": {
+      "new": "New",
+      "earlier": "Earlier"
+    }
+  },
+  "Profile": {
+    "guest": "Guest",
+    "nicknameHint": "Nickname · only psychologists see it",
+    "sections": {
+      "request": "Active request",
+      "bookings": "Booked sessions",
+      "vouchers": "Gifted vouchers",
+      "registrations": "My sign-ups",
+      "settings": "Settings"
+    },
+    "voucherPaid": "Issued",
+    "voucherAwaiting": "Awaiting payment",
+    "language": "Language",
+    "links": {
+      "psychologists": "All psychologists",
+      "groups": "Group sessions",
+      "volunteer": "For psychologists — volunteer"
+    },
+    "request": {
+      "emptyTitle": "No active request",
+      "emptyText": "Send a request for a free session — you'll see here when someone replies.",
+      "emptyAction": "Request a free session",
+      "badge": "Free session",
+      "waiting": "Waiting for a psychologist",
+      "offers": "{count, plural, one {# suggested time} other {# suggested times}}",
+      "waitingText": "Psychologists whose topics match are reading your request. You'll get a notification as soon as someone suggests a time.",
+      "noOffers": "Nobody can accept right now. Try more days or \"Any\" for the format.",
+      "new": "New request",
+      "cancel": "Cancel request"
+    }
+  },
+  "SchedulePage": {
+    "title": "Book a session",
+    "text": "For yourself or as a gift for someone."
+  },
+  "PaidSessionPage": {
+    "eyebrow": "Paid session",
+    "title": "Pick a therapist",
+    "text": "Same price online and in person. You confirm the time right away, no waiting."
+  },
+  "GiftSessionPage": {
+    "eyebrow": "Gift a session",
+    "title": "Who are you gifting a session to?",
+    "text": "Pick a therapist, no time slot — the person who gets the voucher arranges the time."
+  },
+  "GiftPaymentPage": {
+    "eyebrow": "Gift a session",
+    "title": "Payment details"
+  },
+  "GiftVoucherPage": {
+    "eyebrow": "Your gift is ready",
+    "title": "Your voucher",
+    "text": "Share it or print it. Everything needed to use it is on the ticket."
+  },
+  "NotificationsPage": {
+    "title": "Notifications"
+  },
+  "ProfilePage": {
+    "title": "Profile"
   }
 }

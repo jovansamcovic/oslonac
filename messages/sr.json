@@ -22,14 +22,19 @@
       "groups": "Grupe",
       "volunteer": "Za psihologe",
       "request": "Zatraži razgovor"
-    }
+    },
+    "notifications": "Obaveštenja",
+    "notificationsUnread": "Obaveštenja (ima novih)",
+    "schedule": "Zakaži"
   },
   "BottomMenu": {
     "ariaLabel": "Mobilni meni",
     "home": "Početna",
     "psychologists": "Psiholozi",
     "request": "Razgovor",
-    "groups": "Grupe"
+    "groups": "Grupe",
+    "schedule": "Zakaži",
+    "profile": "Profil"
   },
   "Footer": {
     "about": "Oslonac je inicijativa koja okuplja psihologe spremne da deo svog vremena poklone ljudima iz grada {city}. Bez cene, bez liste čekanja od šest meseci.",
@@ -40,7 +45,8 @@
     },
     "crisisTitle": "Ako ti je pomoć potrebna odmah",
     "disclaimer": "Oslonac nije hitna služba i ne zamenjuje psihijatrijsku pomoć. U slučaju neposredne opasnosti pozovi 194 ili 112.",
-    "copyright": "© {year} Oslonac"
+    "copyright": "© {year} Oslonac",
+    "demo": "Demo koncept · podaci su izmišljeni"
   },
   "CrisisHelp": {
     "button": "Hitna pomoć",
@@ -109,7 +115,10 @@
       "online": "Online",
       "in-person": "Uživo"
     },
-    "freeSlots": "{count, plural, one {# besplatan termin mesečno} few {# besplatna termina mesečno} other {# besplatnih termina mesečno}}"
+    "freeSlots": "{count, plural, one {# besplatan termin mesečno} few {# besplatna termina mesečno} other {# besplatnih termina mesečno}}",
+    "verified": "Verifikovan profil",
+    "verifiedLong": "Verifikovan · priložen dokaz o diplomi i licenci",
+    "notVerified": "Dokaz o licenci još nije priložen"
   },
   "Catalog": {
     "count": "{count, plural, =0 {Nema psihologa za ove filtere} one {# psiholog} few {# psihologa} other {# psihologa}}",
@@ -298,6 +307,13 @@
       "emptyTitle": "Trenutno niko ne može da prihvati",
       "emptyText": "Probaj sa više dana, drugim delom dana ili „Svejedno“ za način razgovora.",
       "edit": "Izmeni zahtev"
+    },
+    "sent": {
+      "title": "Zahtev je poslat",
+      "text": "Čekamo da se javi psiholog čije se iskustvo poklapa sa tvojim temama. Dobićeš obaveštenje čim stigne predlog termina.",
+      "profileHint": "Status zahteva i predloge termina pratiš na svom profilu.",
+      "toProfile": "Pogledaj na profilu",
+      "toHome": "Nazad na početnu"
     }
   },
   "HomePage": {
@@ -316,7 +332,8 @@
       "title": "Ponekad pomaže čuti da nisi jedini/a",
       "text": "Predloži temu ili se pridruži postojećoj. Grupa se formira kada se skupi dovoljno ljudi.",
       "all": "Sve teme"
-    }
+    },
+    "title": "Oslonac — objave, događaji i grupe psihologa iz Kragujevca"
   },
   "PsychologistsPage": {
     "eyebrow": "Psiholozi",
@@ -335,7 +352,12 @@
       "title": "Želiš da razgovaraš?",
       "text": "Pošalji zahtev sa temama — ako je {name} slobodan/na, videćeš ponudu među prvima.",
       "button": "Zatraži razgovor"
-    }
+    },
+    "paid": {
+      "title": "Plaćena seansa",
+      "text": "{price} · 50 min · termin potvrđuješ odmah"
+    },
+    "gift": "Pokloni seansu kod: {name}"
   },
   "RequestSessionPage": {
     "eyebrow": "Zahtev za razgovor",
@@ -362,5 +384,251 @@
     "title": "Ova stranica ne postoji",
     "text": "Možda je link zastareo. Vrati se na početnu i probaj ponovo.",
     "home": "Na početnu"
+  },
+  "Sponsor": {
+    "label": "Sponzor",
+    "aria": "Sponzor: {name}"
+  },
+  "Rank": {
+    "aria": "Rang {rank}: {count} besplatnih seansi",
+    "levels": {
+      "bronze": "Bronza",
+      "silver": "Srebro",
+      "gold": "Zlato",
+      "platinum": "Platina"
+    },
+    "held": "{count, plural, one {održana besplatna seansa} few {održane besplatne seanse} other {održanih besplatnih seansi}}",
+    "none": "Još bez ranga — prvi nivo je od 10 seansi",
+    "toNext": "{count, plural, one {Još # do ranga {rank}} few {Još # do ranga {rank}} other {Još # do ranga {rank}}}"
+  },
+  "Feed": {
+    "kinds": {
+      "post": "Objava",
+      "event": "Događaj",
+      "group": "Grupa",
+      "exercise": "Vežba",
+      "reminder": "Podsetnik"
+    },
+    "exerciseKicker": "Vežba za ovu nedelju",
+    "reminderKicker": "Podsetnik za danas",
+    "free": "Besplatno",
+    "pricePer": "{price} po susretu",
+    "spots": "{left, plural, one {Još # mesto} few {Još # mesta} other {Još # mesta}} od {total}",
+    "meetings": "{count, plural, one {# susret} few {# susreta} other {# susreta}}",
+    "more": "više",
+    "empty": "Ovde još nema ničega.",
+    "filters": {
+      "label": "Prikaži",
+      "all": "Sve",
+      "posts": "Objave",
+      "events": "Događaji",
+      "groups": "Grupe",
+      "exercises": "Vežbe"
+    }
+  },
+  "RegisterInterest": {
+    "event": "Prijavi se",
+    "group": "Pridruži se",
+    "registered": "Prijavljen/a si",
+    "full": "Popunjeno"
+  },
+  "MarkExerciseDone": {
+    "mark": "Označi kao urađeno",
+    "done": "Urađeno"
+  },
+  "ConfirmAttendance": {
+    "yes": "Dolazim",
+    "no": "Ne mogu",
+    "confirmed": "Potvrđeno, vidimo se.",
+    "released": "Termin je oslobođen za nekog drugog.",
+    "undo": "Poništi"
+  },
+  "GiftForm": {
+    "choose": "Kod koga poklanjaš seansu?",
+    "perSession": "po seansi",
+    "sessions": "Broj seansi",
+    "less": "Manje",
+    "more": "Više",
+    "dedication": "Posveta na vaučeru",
+    "optional": "nije obavezno",
+    "dedicationHint": "Štampa se na vaučeru. Ne piši ništa što osoba ne bi želela da drugi vide.",
+    "dedicationPlaceholder": "npr. Za Maju, da ima nekog da je sasluša",
+    "submit": "Nastavi na uplatu · {total}"
+  },
+  "GiftPayment": {
+    "paid": "Uplatio/la sam",
+    "later": "Platiću kasnije",
+    "notFoundTitle": "Ne nalazimo ovaj poklon",
+    "notFoundText": "Vaučer se čuva na uređaju na kom je napravljen. Napravi novi ili otvori link sa tog uređaja.",
+    "start": "Pokloni seansu",
+    "summary": "{count, plural, one {# seansa} few {# seanse} other {# seansi}} kod: {name}. Vaučer stiže čim uplata bude evidentirana.",
+    "qrLabel": "IPS QR kod za uplatu",
+    "qrTitle": "Plati skeniranjem",
+    "qrText": "Otvori aplikaciju svoje banke i skeniraj IPS QR kod — podaci se popune sami.",
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "fields": {
+      "recipient": "Primalac",
+      "account": "Račun primaoca",
+      "amount": "Iznos",
+      "model": "Model",
+      "reference": "Poziv na broj",
+      "purpose": "Svrha uplate"
+    },
+    "note": "Obavezno upiši poziv na broj — po njemu povezujemo uplatu sa tvojim vaučerom. U demo verziji vaučer se izdaje odmah.",
+    "openVoucher": "Otvori vaučer"
+  },
+  "ShareVoucher": {
+    "title": "Poklon seansa",
+    "message": "Poklanjam ti razgovor kod terapeuta ({name}) preko Oslonca. Šifra vaučera: {code}",
+    "share": "Podeli vaučer",
+    "copied": "Tekst kopiran",
+    "print": "Štampaj / PDF"
+  },
+  "BookPaid": {
+    "open": "Zakaži",
+    "title": "Izaberi termin",
+    "doneTitle": "Termin je zakazan",
+    "close": "Zatvori",
+    "doneText": "Zakazao/la si seansu kod: {name}. Podsetnik stiže dan ranije, a termin vidiš na profilu.",
+    "toProfile": "Na profil",
+    "slots": "Slobodni termini",
+    "note": "Plaćanje: na licu mesta ili po uputstvu terapeuta. Otkazivanje bez troškova do 24h pre termina.",
+    "confirm": "Potvrdi · {price}",
+    "pick": "Izaberi termin"
+  },
+  "Booking": {
+    "paid": "Plaćeno",
+    "free": "Besplatno"
+  },
+  "Voucher": {
+    "ariaLabel": "Poklon vaučer za razgovor kod: {name}",
+    "kicker": "Poklon seansa",
+    "title": "{count, plural, one {Vaučer za jedan razgovor} few {Vaučer za # razgovora} other {Vaučer za # razgovora}}",
+    "address": "Adresa",
+    "onlineOnly": "Samo online",
+    "phone": "Telefon",
+    "duration": "Trajanje",
+    "durationValue": "50 min · {formats}",
+    "validUntil": "Važi do",
+    "code": "Šifra vaučera",
+    "sessions": "{count, plural, one {# seansa} few {# seanse} other {# seansi}}",
+    "barcode": "Bar kod vaučera",
+    "howTo": "Kako se koristi",
+    "steps": {
+      "contact": "Javi se: {name} — telefonom ili preko Oslonca.",
+      "code": "Reci da imaš vaučer i javi šifru.",
+      "book": "Termin dogovarate direktno. Na licu mesta ne plaćaš ništa."
+    },
+    "notFoundTitle": "Ne nalazimo ovaj vaučer",
+    "notFoundText": "Vaučer se čuva na uređaju na kom je kupljen.",
+    "start": "Pokloni seansu",
+    "awaitingTitle": "Čekamo uplatu",
+    "awaitingText": "Vaučer se izdaje čim uplata bude evidentirana.",
+    "toPayment": "Podaci za uplatu"
+  },
+  "ScheduleOptions": {
+    "free": {
+      "badge": "Besplatno",
+      "title": "Besplatna seansa",
+      "text": "Pošalješ zahtev za dva minuta. Psiholozi volonteri predlažu termin, a ti biraš sa kim."
+    },
+    "paid": {
+      "badge": "Plaćeno",
+      "title": "Plaćena seansa",
+      "text": "Biraš terapeuta sa liste, vidiš cenu i slobodne termine i zakazuješ odmah."
+    },
+    "gift": {
+      "badge": "Poklon",
+      "title": "Pokloni seansu",
+      "text": "Platiš razgovor kod izabranog terapeuta i dobiješ vaučer koji daruješ."
+    }
+  },
+  "PaidCatalog": {
+    "next": "Prvi slobodan:",
+    "filter": "Filtriraj po temi",
+    "all": "Svi",
+    "duration": "50 min"
+  },
+  "Notifications": {
+    "sent": {
+      "title": "Zahtev je poslat.",
+      "body": "Čekamo da se javi psiholog čije se iskustvo poklapa sa tvojim temama.",
+      "action": "Pogledaj zahtev"
+    },
+    "offer": {
+      "body": "{count, plural, one {je prihvatio/la tvoj zahtev i predlaže termin.} few {i još neko su prihvatili zahtev — stigla su # predloga.} other {i još neko su prihvatili zahtev — stiglo je # predloga.}}",
+      "action": "Izaberi termin"
+    },
+    "voucher": {
+      "title": "Vaučer je spreman.",
+      "body": "Uplata za poklon seansu kod: {name} je primljena.",
+      "action": "Otvori vaučer"
+    },
+    "markAll": "Označi sve kao pročitano",
+    "groups": {
+      "new": "Novo",
+      "earlier": "Ranije"
+    }
+  },
+  "Profile": {
+    "guest": "Gost",
+    "nicknameHint": "Nadimak · vide ga samo psiholozi",
+    "sections": {
+      "request": "Aktivan zahtev",
+      "bookings": "Zakazani termini",
+      "vouchers": "Poklonjeni vaučeri",
+      "registrations": "Moje prijave",
+      "settings": "Podešavanja"
+    },
+    "voucherPaid": "Izdat",
+    "voucherAwaiting": "Čeka uplatu",
+    "language": "Jezik",
+    "links": {
+      "psychologists": "Svi psiholozi",
+      "groups": "Grupni razgovori",
+      "volunteer": "Za psihologe — postani volonter"
+    },
+    "request": {
+      "emptyTitle": "Nemaš aktivan zahtev",
+      "emptyText": "Pošalji zahtev za besplatnu seansu — ovde ćeš pratiti kada se neko javi.",
+      "emptyAction": "Zatraži besplatnu seansu",
+      "badge": "Besplatna seansa",
+      "waiting": "Čeka se psiholog",
+      "offers": "{count, plural, one {# predlog termina} few {# predloga termina} other {# predloga termina}}",
+      "waitingText": "Psiholozi čije se teme poklapaju čitaju zahtev. Dobićeš obaveštenje čim neko predloži termin.",
+      "noOffers": "Trenutno niko ne može da prihvati. Probaj sa više dana ili „Svejedno“ za način razgovora.",
+      "new": "Novi zahtev",
+      "cancel": "Otkaži zahtev"
+    }
+  },
+  "SchedulePage": {
+    "title": "Zakaži razgovor",
+    "text": "Za sebe ili kao poklon nekome."
+  },
+  "PaidSessionPage": {
+    "eyebrow": "Plaćena seansa",
+    "title": "Izaberi terapeuta",
+    "text": "Cena je ista za online i uživo. Termin potvrđuješ odmah, bez čekanja."
+  },
+  "GiftSessionPage": {
+    "eyebrow": "Pokloni seansu",
+    "title": "Kome poklanjaš razgovor?",
+    "text": "Biraš terapeuta, bez termina — termin dogovara osoba koja dobije vaučer."
+  },
+  "GiftPaymentPage": {
+    "eyebrow": "Pokloni seansu",
+    "title": "Podaci za uplatu"
+  },
+  "GiftVoucherPage": {
+    "eyebrow": "Poklon je spreman",
+    "title": "Tvoj vaučer",
+    "text": "Podeli ga ili odštampaj. Sve što je potrebno da se iskoristi piše na karti."
+  },
+  "NotificationsPage": {
+    "title": "Obaveštenja"
+  },
+  "ProfilePage": {
+    "title": "Profil"
   }
 }

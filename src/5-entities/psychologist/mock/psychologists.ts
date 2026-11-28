@@ -18,6 +18,10 @@ export const MOCK_PSYCHOLOGISTS: Psychologist[] = [
     practicingSince: 2017,
     location: "Centar, Kragujevac",
     leadsGroups: true,
+    verified: true,
+    pricePerSession: 3000,
+    phone: "+381 6X XXX XXXX",
+    address: "[Adresa ordinacije], Centar, Kragujevac",
     content: {
       sr: {
         title: "Psihološkinja, KBT psihoterapeutkinja",
@@ -52,6 +56,10 @@ export const MOCK_PSYCHOLOGISTS: Psychologist[] = [
     practicingSince: 2015,
     location: "Aerodrom, Kragujevac",
     leadsGroups: true,
+    verified: true,
+    pricePerSession: 3500,
+    phone: "+381 6X XXX XXXX",
+    address: "[Adresa ordinacije], Aerodrom, Kragujevac",
     content: {
       sr: {
         title: "Psiholog, sistemski porodični terapeut",
@@ -85,6 +93,9 @@ export const MOCK_PSYCHOLOGISTS: Psychologist[] = [
     sessionsHeld: 51,
     practicingSince: 2012,
     leadsGroups: false,
+    verified: true,
+    pricePerSession: 2800,
+    phone: "+381 6X XXX XXXX",
     content: {
       sr: {
         title: "Psihološkinja, geštalt psihoterapeutkinja",
@@ -119,6 +130,10 @@ export const MOCK_PSYCHOLOGISTS: Psychologist[] = [
     practicingSince: 2020,
     location: "Pivara, Kragujevac",
     leadsGroups: true,
+    verified: true,
+    pricePerSession: 3000,
+    phone: "+381 6X XXX XXXX",
+    address: "[Adresa ordinacije], Pivara, Kragujevac",
     content: {
       sr: {
         title: "Psiholog, REBT savetnik",
@@ -153,6 +168,10 @@ export const MOCK_PSYCHOLOGISTS: Psychologist[] = [
     practicingSince: 2018,
     location: "Bubanj, Kragujevac",
     leadsGroups: true,
+    verified: false,
+    pricePerSession: 2500,
+    phone: "+381 6X XXX XXXX",
+    address: "[Adresa ordinacije], Bubanj, Kragujevac",
     content: {
       sr: {
         title: "Psihološkinja, TA psihoterapeutkinja pod supervizijom",
@@ -187,6 +206,10 @@ export const MOCK_PSYCHOLOGISTS: Psychologist[] = [
     practicingSince: 2010,
     location: "Stanovo, Kragujevac",
     leadsGroups: false,
+    verified: true,
+    pricePerSession: 3200,
+    phone: "+381 6X XXX XXXX",
+    address: "[Adresa ordinacije], Stanovo, Kragujevac",
     content: {
       sr: {
         title: "Psiholog, psihodinamski psihoterapeut",
@@ -205,6 +228,42 @@ export const MOCK_PSYCHOLOGISTS: Psychologist[] = [
           "He believes that showing up is enough — the rest is built slowly.",
         ],
         firstSession: "In the first meeting he mostly listens. No preparation, no \"wrong\" way to start.",
+      },
+    },
+  },
+  {
+    slug: "ana-minatovic",
+    name: "Ana Minatović",
+    color: "#4A6FA5",
+    topics: ["relationships", "self-esteem", "anxiety"],
+    formats: ["online"],
+    approaches: ["Psihodinamska"],
+    languages: ["Srpski", "English"],
+    freeSlotsPerMonth: 4,
+    sessionsHeld: 54,
+    practicingSince: 2011,
+    leadsGroups: true,
+    verified: true,
+    pricePerSession: 3200,
+    phone: "+381 6X XXX XXXX",
+    content: {
+      sr: {
+        title: "Psihološkinja, psihodinamska psihoterapeutkinja",
+        summary: "Odnosi u kojima se gubiš: manipulacija, granice i samopouzdanje.",
+        bio: [
+          "Petnaest godina radi sa ljudima koji izlaze iz iscrpljujućih odnosa — partnerskih, porodičnih i poslovnih.",
+          "Redovno drži besplatne webinare, jer smatra da je prepoznavanje obrasca pola posla.",
+        ],
+        firstSession: "Prvi razgovor je online, oko 50 minuta. Pričate o tome šta se ponavlja u vašim odnosima i šta biste voleli da promenite.",
+      },
+      en: {
+        title: "Psychologist, psychodynamic psychotherapist",
+        summary: "Relationships where you lose yourself: manipulation, boundaries and self-esteem.",
+        bio: [
+          "For fifteen years she has worked with people leaving draining relationships — romantic, family and work.",
+          "She regularly hosts free webinars, believing that recognising the pattern is half the work.",
+        ],
+        firstSession: "The first conversation is online, about 50 minutes. You talk about what keeps repeating in your relationships and what you'd like to change.",
       },
     },
   },

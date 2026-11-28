@@ -7,6 +7,8 @@ import { Avatar, InfoRow } from "@/src/6-shared/ui";
 
 import { getPsychologistContent } from "../model/selectors";
 import type { Psychologist } from "../model/types";
+import { RankBadge } from "./rank-badge";
+import { VerifiedBadge } from "./verified-badge";
 
 type PsychologistCardProps = { psychologist: Psychologist };
 
@@ -23,7 +25,11 @@ export function PsychologistCard({ psychologist }: PsychologistCardProps) {
       <div className="flex items-start gap-3">
         <Avatar name={psychologist.name} color={psychologist.color} />
         <div className="min-w-0 flex-1">
-          <p className="font-display text-lg leading-tight text-[var(--teal)]">{psychologist.name}</p>
+          <p className="flex items-center gap-1.5 font-display text-lg leading-tight text-[var(--teal)]">
+            {psychologist.name}
+            {psychologist.verified && <VerifiedBadge />}
+            <RankBadge freeSessions={psychologist.sessionsHeld} />
+          </p>
           <p className="mt-0.5 text-sm text-[var(--teal)]/60">{content.title}</p>
         </div>
         <ArrowUpRight className="size-5 shrink-0 text-[var(--teal)]/30 transition group-hover:text-[var(--clay)]" aria-hidden="true" />
