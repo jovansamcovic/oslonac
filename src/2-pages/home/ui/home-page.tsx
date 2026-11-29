@@ -12,7 +12,6 @@ export function HomePage({ feed, psychologists }: HomePageProps) {
 
   return (
     <div className="mx-auto w-full max-w-[640px] pb-6 sm:px-8">
-      <h1 className="px-5 pt-6 font-display text-[clamp(2rem,10vw,2.75rem)] leading-[0.95] text-[var(--night)] sm:px-0">{t("heading")}</h1>
       <HomeFeed items={feed} psychologists={psychologists} />
     </div>
   );
