@@ -41,8 +41,8 @@ export function VolunteerSignup() {
   if (status === "done") return <VolunteerSuccess name={name} />;
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-5 rounded-[28px] bg-white p-6 sm:p-8">
-      <div className="grid gap-5 sm:grid-cols-2">
+    <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-5 rounded-[28px] border-2 border-[var(--night)] p-5 sm:p-8">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <FormField label={t("fields.fullName")} htmlFor="fullName">
           <Input id="fullName" name="fullName" autoComplete="name" />
         </FormField>

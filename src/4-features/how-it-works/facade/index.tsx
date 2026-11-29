@@ -7,9 +7,9 @@ export function HowItWorksSteps() {
   const t = useTranslations("HowItWorks.steps");
 
   return (
-    <ol className="grid gap-4 sm:grid-cols-2">
+    <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2">
       {STEPS.map((step, index) => (
-        <li key={step} className="flex gap-4 rounded-[28px] bg-white p-5">
+        <li key={step} className="flex gap-4 rounded-[28px] border-2 border-[var(--night)] p-5">
           <span className="grid size-10 shrink-0 place-items-center rounded-full bg-[var(--sage-soft)] font-display text-lg text-[var(--sage-deep)]">
             {index + 1}
           </span>

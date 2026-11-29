@@ -40,7 +40,7 @@ export function GiftPaymentPanel({ code, psychologists }: GiftPaymentPanelProps)
         {t("summary", { count: voucher.sessions, name: psychologist?.name ?? "" })}
       </p>
 
-      <div className="flex items-center gap-4 rounded-3xl border border-[var(--line)] bg-white p-4">
+      <div className="flex items-center gap-4 rounded-3xl border-2 border-[var(--night)] p-4">
         {/* TODO: pravi NBS IPS QR (K:PR|V:01|C:1|R:račun|N:primalac|I:RSD…|SF:289|S:svrha|RO:poziv na broj) kada bude poznat račun */}
         <div role="img" aria-label={t("qrLabel")} className="grid size-24 shrink-0 place-items-center rounded-2xl border-2 border-dashed border-[var(--teal)]/30 text-[var(--teal)]/60">
           <QrCode className="size-10" aria-hidden="true" />
@@ -51,7 +51,7 @@ export function GiftPaymentPanel({ code, psychologists }: GiftPaymentPanelProps)
         </div>
       </div>
 
-      <div className="rounded-3xl border border-[var(--line)] bg-white px-4">
+      <div className="rounded-3xl border-2 border-[var(--night)] px-4">
         <CopyField label={t("fields.recipient")} value={details.recipient} mono={false} {...copy} />
         <CopyField label={t("fields.account")} value={details.account} {...copy} />
         <CopyField label={t("fields.amount")} value={formatRsd(details.amount, locale, 2)} {...copy} />

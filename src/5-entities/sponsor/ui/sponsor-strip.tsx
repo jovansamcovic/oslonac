@@ -1,17 +1,15 @@
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 
 import type { Sponsor } from "../model/types";
 
-/** Traka sponzora — tekstualna, bez logotipa dok ne stigne odobrenje. */
+/** Traka sponzora: Noć pozadina, lipa tekst — sponzor se vidi kroz broj omogućenih razgovora. */
 export function SponsorStrip({ sponsor }: { sponsor: Sponsor }) {
   const t = useTranslations("Sponsor");
-  const locale = useLocale() as "sr" | "en";
 
   const content = (
     <>
-      <span className="truncate font-bold tracking-[0.02em]">{sponsor.name}</span>
-      <span className="hidden truncate opacity-90 min-[360px]:inline">{sponsor.tagline[locale]}</span>
-      <span className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.12em] opacity-85">{t("label")}</span>
+      <span className="min-w-0 truncate font-semibold">{t("funded", { name: sponsor.name, count: sponsor.sessionsFunded })}</span>
+      <span className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--cream)]/80">{t("label")}</span>
     </>
   );
 
@@ -21,6 +19,6 @@ export function SponsorStrip({ sponsor }: { sponsor: Sponsor }) {
   return sponsor.href ? (
     <a href={sponsor.href} target="_blank" rel="noopener sponsored" className={className} style={style}>{content}</a>
   ) : (
-    <div className={className} style={style} aria-label={t("aria", { name: sponsor.name })}>{content}</div>
+    <div className={className} style={style}>{content}</div>
   );
 }

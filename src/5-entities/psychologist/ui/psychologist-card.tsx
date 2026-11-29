@@ -20,7 +20,7 @@ export function PsychologistCard({ psychologist }: PsychologistCardProps) {
   return (
     <Link
       href={`/psiholozi/${psychologist.slug}`}
-      className="group flex h-full flex-col gap-4 rounded-[28px] border border-[var(--line)] bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-[0_12px_32px_-16px_rgba(31,58,61,0.35)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--clay)]"
+      className="group flex h-full flex-col gap-4 rounded-[28px] border-2 border-[var(--night)] p-5 transition hover:-translate-y-0.5 hover:shadow-[0_12px_32px_-16px_rgba(31,58,61,0.35)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--clay)]"
     >
       <div className="flex items-start gap-3">
         <Avatar name={psychologist.name} color={psychologist.color} />

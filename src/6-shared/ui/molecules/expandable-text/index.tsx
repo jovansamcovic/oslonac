@@ -25,7 +25,7 @@ export function ExpandableText({ lead, short, full, moreLabel, className }: Expa
           type="button"
           onClick={() => setOpen(true)}
           aria-expanded={false}
-          className="ml-1 text-[var(--teal)]/55 hover:text-[var(--teal)]"
+          className="ml-1 font-semibold text-[var(--night)] underline underline-offset-2"
         >
           … {moreLabel}
         </button>

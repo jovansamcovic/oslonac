@@ -262,7 +262,8 @@
       "gathering": "Gathering interest",
       "forming": "Group forming",
       "scheduled": "Scheduled"
-    }
+    },
+    "interestedFull": "{count} interested — enough for a group"
   },
   "GroupBoard": {
     "filterLabel": "Group filter",
@@ -309,11 +310,12 @@
       "edit": "Edit request"
     },
     "sent": {
-      "title": "Request sent",
+      "title": "We're here. Request sent.",
       "text": "We're waiting for a psychologist whose experience matches your topics. You'll get a notification as soon as a time is suggested.",
       "profileHint": "Track your request and suggested times on your profile.",
       "toProfile": "View on profile",
-      "toHome": "Back to home"
+      "toHome": "Back to home",
+      "stamp": "Sent"
     }
   },
   "HomePage": {
@@ -333,7 +335,8 @@
       "text": "Suggest a topic or join an existing one. A group forms once enough people sign up.",
       "all": "All topics"
     },
-    "title": "Oslonac — posts, events and groups from Kragujevac psychologists"
+    "title": "Oslonac — posts, events and groups from Kragujevac psychologists",
+    "heading": "What's new in your city"
   },
   "PsychologistsPage": {
     "eyebrow": "Psychologists",
@@ -387,7 +390,8 @@
   },
   "Sponsor": {
     "label": "Sponsor",
-    "aria": "Sponsor: {name}"
+    "aria": "Sponsor: {name}",
+    "funded": "{name} funded {count} sessions this month"
   },
   "Rank": {
     "aria": "{rank} rank: {count} free sessions",
@@ -399,7 +403,9 @@
     },
     "held": "{count, plural, one {free session held} other {free sessions held}}",
     "none": "No rank yet — the first level starts at 10 sessions",
-    "toNext": "{count} more to {rank}"
+    "toNext": "{count} more to {rank}",
+    "title": "Volunteer rank",
+    "viaOslonac": "given through Oslonac"
   },
   "Feed": {
     "kinds": {
@@ -453,7 +459,7 @@
     "optional": "optional",
     "dedicationHint": "Printed on the voucher. Don't write anything the person wouldn't want others to see.",
     "dedicationPlaceholder": "e.g. For Maja, so she has someone to listen",
-    "submit": "Continue to payment · {total}"
+    "submit": "To payment · {total}"
   },
   "GiftPayment": {
     "paid": "I've paid",
@@ -525,12 +531,14 @@
     "start": "Gift a session",
     "awaitingTitle": "Waiting for payment",
     "awaitingText": "The voucher is issued as soon as the payment is recorded.",
-    "toPayment": "Payment details"
+    "toPayment": "Payment details",
+    "headline": "Someone is thinking of you.",
+    "with": "Session with"
   },
   "ScheduleOptions": {
     "free": {
       "badge": "Free",
-      "title": "Free session",
+      "title": "First conversation",
       "text": "Send a request in two minutes. Volunteer psychologists suggest a time, and you choose who to talk to."
     },
     "paid": {
@@ -541,7 +549,7 @@
     "gift": {
       "badge": "Gift",
       "title": "Gift a session",
-      "text": "Pay for a session with a therapist of your choice and get a voucher to give away."
+      "text": "Be someone's support. You pay for a session, they get a voucher."
     }
   },
   "PaidCatalog": {
@@ -603,7 +611,7 @@
     }
   },
   "SchedulePage": {
-    "title": "Book a session",
+    "title": "How would you like to start?",
     "text": "For yourself or as a gift for someone."
   },
   "PaidSessionPage": {

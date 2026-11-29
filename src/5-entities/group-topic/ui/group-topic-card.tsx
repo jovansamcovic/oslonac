@@ -26,7 +26,7 @@ export function GroupTopicCard({ topic, action }: GroupTopicCardProps) {
   const facilitator = topic.facilitatorSlug ? getPsychologistBySlug(topic.facilitatorSlug) : undefined;
 
   return (
-    <article className="flex flex-col gap-4 rounded-[28px] border border-[var(--line)] bg-white p-5">
+    <article className="flex flex-col gap-4 rounded-[28px] border-2 border-[var(--night)] p-5">
       <div className="flex flex-wrap items-center gap-2">
         <GroupStatusBadge status={topic.status} />
         <TopicBadge topic={topic.category} />

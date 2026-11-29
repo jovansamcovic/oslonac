@@ -83,6 +83,26 @@ Pravila:
 
 **Pre objave popuniti:** `PAYMENT_DETAILS` u `6-shared/config/site.ts` (pravno lice, račun), telefone i adrese terapeuta u mock podacima, pravi IPS QR kod. Za sponzora su potrebni ugovor i logo.
 
+## Brend v3
+
+Izgled je napravljen tako da se Oslonac prepozna bez čitanja imena.
+
+- **Znak:** lopta koja se oslanja na polukrug (`LogoMark`). Isti znak stoji na aktivnoj stavci donjeg menija, na medaljama ranga i na vaučeru.
+- **Paleta** (`app/globals.css`):
+  - Noć `#1C1840`: tekst i tamne površine.
+  - Žar `#FF5B35`: jedna glavna akcija po ekranu; tekst na njoj je uvek Noć.
+  - Lipa `#D8F36A`: besplatno i pečati.
+  - Jorgovan `#CFC4F7`: grupe i mir.
+  - Kreč `#F4EFE6`: podloga.
+  - Stari nazivi promenljivih (`--teal`, `--clay`, `--sage`) su zadržani i pokazuju na nove boje.
+- **Oblici:**
+  - `.shape-arch`: luk za avatare i slike.
+  - `.shape-arch-wide`: naslovne slike objava.
+  - `.shape-bowl`: „činija“, kartice sa zaobljenim dnom.
+  - `.stamp`: zakošeni pečat.
+- **Pismo:** Bricolage Grotesque 800 za naslove i Instrument Sans za tekst. Oba se učitavaju preko `next/font/google`, sa latin-ext za č, ć, š, đ i ž.
+- **Mobilni prikaz:** provereno na 320, 360 i 390 px, bez horizontalnog skrola i bez preklapanja. Dugmad na dnu (izbor termina, „Na uplatu“) su `sticky`, a ne `fixed`, pa ne prekrivaju ostatak stranice.
+
 ## Gde ide backend
 
 Sva mesta su označena komentarima `Kad BE bude gotov` / `TODO(BE)`:

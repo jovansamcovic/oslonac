@@ -15,7 +15,7 @@ export function SessionRequestFlow({ initialTopics }: { initialTopics?: TopicId[
   return (
     <div className="flex flex-col gap-6">
       <CrisisHelp variant="banner" />
-      <div className="rounded-[32px] bg-white p-6 sm:p-8">
+      <div className="rounded-[32px] border-2 border-[var(--night)] p-5 sm:p-8">
         <SessionRequestForm initialTopics={initialTopics} onSubmit={flow.submit} />
       </div>
     </div>

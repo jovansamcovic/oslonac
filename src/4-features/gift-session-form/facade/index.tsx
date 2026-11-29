@@ -46,9 +46,9 @@ export function GiftSessionForm({ psychologists, initialSlug }: GiftSessionFormP
         event.preventDefault();
         submit();
       }}
-      className="flex flex-col gap-6 pb-28"
+      className="flex flex-col gap-6"
     >
-      <fieldset className="flex flex-col gap-3">
+      <fieldset className="flex min-w-0 flex-col gap-3">
         <legend className="mb-3 text-sm font-medium text-[var(--teal)]">{t("choose")}</legend>
         {psychologists.map((psychologist) => {
           const selected = psychologist.slug === slug;
@@ -76,7 +76,7 @@ export function GiftSessionForm({ psychologists, initialSlug }: GiftSessionFormP
         })}
       </fieldset>
 
-      <div className="flex items-center justify-between gap-4 rounded-3xl border border-[var(--line)] bg-white p-4">
+      <div className="flex items-center justify-between gap-4 rounded-3xl border-2 border-[var(--night)] p-4">
         <span className="text-[15px] font-medium text-[var(--teal)]">{t("sessions")}</span>
         <Stepper value={sessions} onChange={setSessions} min={1} max={10} decreaseLabel={t("less")} increaseLabel={t("more")} />
       </div>
@@ -85,8 +85,9 @@ export function GiftSessionForm({ psychologists, initialSlug }: GiftSessionFormP
         <Input id="gift-dedication" maxLength={120} value={dedication} onChange={(event) => setDedication(event.target.value)} placeholder={t("dedicationPlaceholder")} />
       </FormField>
 
-      <div className="fixed inset-x-0 bottom-[calc(81px+env(safe-area-inset-bottom))] z-40 bg-gradient-to-t from-[var(--cream)] via-[var(--cream)] to-transparent px-5 pb-3 pt-8 md:bottom-0 md:pb-[calc(16px+env(safe-area-inset-bottom))]">
-        <div className="mx-auto max-w-[640px]">
+      {/* Sticky (ne fixed): ostaje iznad donjeg menija dok je forma na ekranu, a ne prekriva footer */}
+      <div className="sticky bottom-[calc(76px+env(safe-area-inset-bottom))] z-30 -mx-1 rounded-full bg-[var(--cream)] p-1 md:bottom-4">
+        <div>
           <Button type="submit" size="lg" fullWidth disabled={!chosen} rightIcon={<ArrowRight className="size-5" aria-hidden="true" />}>
             {t("submit", { total: formatRsd(total, locale) })}
           </Button>

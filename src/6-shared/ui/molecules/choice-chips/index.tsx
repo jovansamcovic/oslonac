@@ -26,11 +26,11 @@ export function ChoiceChips<T extends string>({ options, value, onChange, ariaLa
             aria-checked={active}
             onClick={() => onChange(option.value)}
             className={cn(
-              "h-10 shrink-0 rounded-full border px-4 text-sm font-medium transition-colors",
-              "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--clay)]",
+              "h-10 shrink-0 rounded-full border-2 px-4 text-sm font-semibold transition-colors",
+              "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ember)]",
               active
-                ? "border-[var(--teal)] bg-[var(--teal)] text-[var(--cream)]"
-                : "border-[var(--line)] bg-white text-[var(--teal)] hover:border-[var(--sage-deep)]",
+                ? "border-[var(--night)] bg-[var(--night)] text-[var(--cream)]"
+                : "border-[var(--night)] bg-transparent text-[var(--night)] hover:bg-[var(--night)]/8",
             )}
           >
             {option.label}

@@ -46,7 +46,7 @@ export function GiftVoucherView({ code, psychologists }: GiftVoucherViewProps) {
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="rounded-[32px] bg-[var(--sand)] px-4 py-6 sm:px-8 print:bg-transparent">
+      <div className="rounded-[32px] bg-[var(--night)] px-4 py-6 sm:px-8 print:bg-transparent print:p-0">
         <VoucherTicket voucher={voucher} psychologist={psychologist} />
       </div>
       <ShareVoucher code={voucher.code} psychologistName={psychologist.name} />

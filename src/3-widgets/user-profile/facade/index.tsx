@@ -1,6 +1,6 @@
 "use client";
 
-import { Gift, Ticket } from "lucide-react";
+import { Ticket } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
 import { LanguageSwitcher } from "@/src/4-features/language-switcher";
@@ -12,7 +12,7 @@ import { useActiveRequest } from "@/src/5-entities/session-request";
 import { useVouchers } from "@/src/5-entities/voucher";
 import { Link } from "@/src/i18n/navigation";
 import { formatRsd, useFormatDate } from "@/src/6-shared/lib";
-import { Avatar } from "@/src/6-shared/ui";
+import { Avatar, LogoMark } from "@/src/6-shared/ui";
 
 import { ActiveRequest } from "../ui/active-request";
 import { ProfileSection } from "../ui/profile-section";
@@ -36,10 +36,10 @@ export function UserProfile({ psychologists, feed }: UserProfileProps) {
   return (
     <div className="flex flex-col gap-8">
       <header className="flex items-center gap-4">
-        <Avatar name={nickname} color="var(--sage-deep)" size="lg" />
+        <Avatar name={nickname} tone="var(--lime)" size="lg" />
         <div>
-          <p className="font-display text-2xl text-[var(--teal)]">{nickname}</p>
-          <p className="text-sm text-[var(--teal)]/65">{t("nicknameHint")}</p>
+          <p className="font-display text-4xl leading-none text-[var(--night)]">{nickname}</p>
+          <p className="mt-1.5 text-sm text-[var(--night)]/80">{t("nicknameHint")}</p>
         </div>
       </header>
 
@@ -68,14 +68,14 @@ export function UserProfile({ psychologists, feed }: UserProfileProps) {
                 <li key={voucher.code}>
                   <Link
                     href={{ pathname: paid ? "/pokloni-seansu/vaucer" : "/pokloni-seansu/uplata", query: { kod: voucher.code } }}
-                    className="flex items-center gap-3 rounded-3xl border border-[var(--line)] bg-white p-4 hover:border-[var(--sage)]"
+                    className="flex items-center gap-3 rounded-3xl border-2 border-[var(--night)] p-4 hover:bg-[var(--night)]/5"
                   >
-                    <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#FFF1DE] text-[#7A3F06]"><Gift className="size-5" aria-hidden="true" /></span>
+                    <LogoMark className="h-8 w-9" base="var(--lilac)" />
                     <span className="min-w-0 flex-1">
                       <span className="block truncate font-medium text-[var(--teal)]">{psychologist?.name}</span>
                       <span className="block font-mono text-xs text-[var(--teal)]/65">{voucher.code} · {formatRsd(voucher.amount, locale)}</span>
                     </span>
-                    <span className={paid ? "shrink-0 rounded-full bg-[var(--sage-soft)] px-2.5 py-1 text-xs font-semibold text-[#33573F]" : "shrink-0 rounded-full bg-[var(--sand)] px-2.5 py-1 text-xs font-semibold text-[var(--teal)]"}>
+                    <span className={paid ? "stamp shrink-0" : "stamp shrink-0 bg-[var(--sand-deep)]"}>
                       {paid ? t("voucherPaid") : t("voucherAwaiting")}
                     </span>
                   </Link>
@@ -90,8 +90,8 @@ export function UserProfile({ psychologists, feed }: UserProfileProps) {
         <ProfileSection id="profile-registrations" title={t("sections.registrations")}>
           <ul className="flex flex-col gap-2">
             {registrations.map((item) => (
-              <li key={item.id} className="flex items-center gap-3 rounded-3xl border border-[var(--line)] bg-white p-4">
-                <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#E6ECF7] text-[#24467F]"><Ticket className="size-5" aria-hidden="true" /></span>
+              <li key={item.id} className="flex items-center gap-3 rounded-3xl border-2 border-[var(--night)] p-4">
+                <span className="shape-arch grid h-11 w-9 shrink-0 place-items-center bg-[var(--lilac)] text-[var(--night)]"><Ticket className="size-4" aria-hidden="true" /></span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate font-medium text-[var(--teal)]">{"cover" in item ? pickLocale(item.cover.headline, locale) : ""}</span>
                   {hasSchedule(item) && (
@@ -107,14 +107,14 @@ export function UserProfile({ psychologists, feed }: UserProfileProps) {
       )}
 
       <ProfileSection id="profile-settings" title={t("sections.settings")}>
-        <div className="flex items-center justify-between gap-3 rounded-3xl border border-[var(--line)] bg-white p-4">
+        <div className="flex items-center justify-between gap-3 rounded-3xl border-2 border-[var(--night)] p-4">
           <span className="text-[15px] text-[var(--teal)]">{t("language")}</span>
           <LanguageSwitcher />
         </div>
-        <nav className="flex flex-col divide-y divide-[var(--line)] rounded-3xl border border-[var(--line)] bg-white">
-          <Link href="/psiholozi" className="px-4 py-3.5 text-[15px] text-[var(--teal)] hover:bg-[var(--sand)]/40">{t("links.psychologists")}</Link>
-          <Link href="/grupe" className="px-4 py-3.5 text-[15px] text-[var(--teal)] hover:bg-[var(--sand)]/40">{t("links.groups")}</Link>
-          <Link href="/volontiraj" className="px-4 py-3.5 text-[15px] text-[var(--teal)] hover:bg-[var(--sand)]/40">{t("links.volunteer")}</Link>
+        <nav className="flex flex-col divide-y-2 divide-[var(--night)]/10 overflow-hidden rounded-3xl border-2 border-[var(--night)]">
+          <Link href="/psiholozi" className="px-4 py-3.5 text-[15px] text-[var(--teal)] hover:bg-[var(--night)]/5">{t("links.psychologists")}</Link>
+          <Link href="/grupe" className="px-4 py-3.5 text-[15px] text-[var(--teal)] hover:bg-[var(--night)]/5">{t("links.groups")}</Link>
+          <Link href="/volontiraj" className="px-4 py-3.5 text-[15px] text-[var(--teal)] hover:bg-[var(--night)]/5">{t("links.volunteer")}</Link>
         </nav>
       </ProfileSection>
 

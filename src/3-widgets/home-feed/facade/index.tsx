@@ -29,14 +29,14 @@ export function HomeFeed({ items, psychologists }: HomeFeedProps) {
 
   return (
     <div className="flex flex-col">
-      <div className="sticky top-[96px] z-30 bg-[var(--cream)]/95 px-5 py-3 backdrop-blur-md sm:top-[104px] sm:px-0">
+      <div className="sticky top-[96px] z-30 bg-[var(--cream)] px-5 py-3 sm:top-[104px] sm:px-0">
         <FeedFilterBar value={filter} onChange={setFilter} />
       </div>
 
       {visible.length === 0 ? (
         <div className="px-5 py-8 sm:px-0"><EmptyState icon={<Inbox />} title={t("empty")} /></div>
       ) : (
-        <ul className="flex flex-col sm:gap-5">
+        <ul className="flex flex-col divide-y-2 divide-[var(--night)]/10">
           {visible.map((item) => {
             const author = bySlug.get(item.authorSlug);
             if (!author) return null;

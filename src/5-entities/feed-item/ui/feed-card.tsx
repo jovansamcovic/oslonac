@@ -10,12 +10,13 @@ import { pickLocale } from "../model/selectors";
 import type { FeedItem, FeedKind } from "../model/types";
 import { FeedCover } from "./feed-cover";
 
-const KIND_BADGE: Record<FeedKind, string> = {
-  post: "bg-[var(--sand)] text-[var(--teal)]",
-  event: "bg-[#E6ECF7] text-[#24467F]",
-  group: "bg-[var(--sage-soft)] text-[#33573F]",
-  exercise: "bg-[#FFF1DE] text-[#7A3F06]",
-  reminder: "bg-[#ECE8F3] text-[#2B2760]",
+/** Vrsta objave kao pečat (zakošena nalepnica). */
+const KIND_STAMP: Record<FeedKind, string> = {
+  post: "bg-[var(--sand-deep)]",
+  event: "bg-[var(--lilac)]",
+  group: "bg-[var(--lime)]",
+  exercise: "bg-[var(--lime)]",
+  reminder: "bg-[var(--lilac)]",
 };
 
 type FeedCardProps = {
@@ -31,12 +32,10 @@ export function FeedCard({ item, author, actions }: FeedCardProps) {
   const formatDate = useFormatDate();
 
   return (
-    <article className="flex flex-col gap-3 overflow-hidden border-b border-[var(--line)] bg-white pb-5 pt-4 sm:rounded-[28px] sm:border">
-      <header className="flex items-center gap-3 px-4">
+    <article className="flex flex-col gap-3.5 px-4 py-5 sm:px-0">
+      <header className="flex items-center gap-3">
         <PsychologistByline psychologist={author} />
-        <span className={cn("shrink-0 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.06em]", KIND_BADGE[item.kind])}>
-          {t(`kinds.${item.kind}`)}
-        </span>
+        <span className={cn("stamp shrink-0", KIND_STAMP[item.kind])}>{t(`kinds.${item.kind}`)}</span>
       </header>
 
       {"cover" in item && <FeedCover cover={item.cover} />}
@@ -44,21 +43,21 @@ export function FeedCard({ item, author, actions }: FeedCardProps) {
       {(item.kind === "exercise" || item.kind === "reminder") && (
         <div
           className={cn(
-            "mx-4 flex flex-col gap-3 rounded-3xl border-[1.5px] border-dashed p-5",
-            item.kind === "exercise" ? "border-[#E2B57A] bg-[#FFF7EC] text-[#3D2A10]" : "border-[#B7B0D6] bg-[#F3F1F8] text-[#2B2760]",
+            "shape-bowl flex flex-col gap-3 border-2 border-dashed border-[var(--night)] px-5 pb-10 pt-5 text-[var(--night)]",
+            item.kind === "exercise" ? "bg-[var(--sage-soft)]" : "bg-[var(--sky)]",
           )}
         >
           <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.1em]">
             <Pin className="size-4" aria-hidden="true" />
             {t(item.kind === "exercise" ? "exerciseKicker" : "reminderKicker")}
           </p>
-          <p className="font-display text-2xl leading-tight">{pickLocale(item.title, locale)}</p>
+          <p className="font-display text-[26px] leading-[1.05]">{pickLocale(item.title, locale)}</p>
           {item.kind === "exercise" && (
             <ol className="flex flex-col gap-2.5">
               {item.steps[locale === "en" ? "en" : "sr"].map((step, index) => (
                 <li key={step} className="flex items-start gap-3 text-[15px] leading-snug">
-                  <span className="grid size-6 shrink-0 place-items-center rounded-full bg-white text-xs font-bold">{index + 1}</span>
-                  {step}
+                  <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[var(--night)] text-xs font-bold text-[var(--lime)]">{index + 1}</span>
+                  <span className="min-w-0">{step}</span>
                 </li>
               ))}
             </ol>
@@ -67,15 +66,15 @@ export function FeedCard({ item, author, actions }: FeedCardProps) {
       )}
 
       {(item.kind === "event" || item.kind === "group") && (
-        <div className="flex flex-col gap-1.5 px-4">
+        <div className="flex flex-col gap-1.5">
           <InfoRow icon={<CalendarDays />}>
-            <span className="font-medium capitalize text-[var(--teal)]">
+            <span className="font-semibold capitalize text-[var(--night)]">
               {formatDate(item.startsAt, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}
             </span>
           </InfoRow>
           <InfoRow icon={item.format === "online" ? <Video /> : <MapPin />}>
             {pickLocale(item.place, locale)} ·{" "}
-            <span className={cn("font-semibold", item.price === null ? "text-[var(--sage-deep)]" : "text-[var(--clay-deep)]")}>
+            <span className="font-bold text-[var(--night)]">
               {item.price === null ? t("free") : t("pricePer", { price: formatRsd(item.price, locale) })}
             </span>
           </InfoRow>
@@ -87,10 +86,10 @@ export function FeedCard({ item, author, actions }: FeedCardProps) {
         </div>
       )}
 
-      {actions && <div className="flex flex-wrap gap-2 px-4">{actions}</div>}
+      {actions && <div className="flex flex-wrap gap-2">{actions}</div>}
 
       <ExpandableText
-        className="px-4 text-[15px] leading-relaxed text-[var(--teal)]"
+        className="text-[15px] leading-relaxed text-[var(--night)]"
         lead={author.name}
         short={pickLocale(item.captionShort, locale)}
         full={pickLocale(item.caption, locale)}

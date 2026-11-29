@@ -13,15 +13,11 @@ export function BookingRow({ booking, psychologist }: { booking: Booking; psycho
   const formatDate = useFormatDate();
 
   return (
-    <div className="flex flex-col gap-3 rounded-3xl border border-[var(--line)] bg-white p-4">
-      <div className="flex items-start justify-between gap-3">
-        <PsychologistMini psychologist={psychologist} />
-        <span className={booking.paid ? "rounded-full bg-[var(--clay-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--clay-deep)]" : "rounded-full bg-[var(--sage-soft)] px-2.5 py-1 text-xs font-semibold text-[#33573F]"}>
-          {booking.paid ? t("paid") : t("free")}
-        </span>
-      </div>
+    <div className="flex flex-col gap-3 rounded-3xl border-2 border-[var(--night)] p-4">
+      <span className={booking.paid ? "stamp self-start bg-[var(--lilac)]" : "stamp self-start"}>{booking.paid ? t("paid") : t("free")}</span>
+      <PsychologistMini psychologist={psychologist} />
       <InfoRow icon={<CalendarCheck2 />}>
-        <span className="font-medium capitalize text-[var(--teal)]">
+        <span className="font-semibold capitalize text-[var(--night)]">
           {formatDate(booking.start, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}
         </span>{" "}
         · {booking.durationMinutes} min

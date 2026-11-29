@@ -43,7 +43,7 @@ export function GroupTherapyBoard({ isMobile, initialTopics }: GroupTherapyBoard
         <ProposeGroupTopic isMobile={isMobile} onPropose={board.propose} />
       </div>
 
-      <ul className="grid gap-4 md:grid-cols-2">
+      <ul className="grid grid-cols-1 gap-4 md:grid-cols-2">
         {visible.map((topic) => (
           <li key={topic.id}>
             <GroupTopicCard

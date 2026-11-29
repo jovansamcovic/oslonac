@@ -19,14 +19,14 @@ export function ChooseOffer({ offers, onConfirm }: ChooseOfferProps) {
   const [selection, setSelection] = useState<OfferSelection | null>(null);
 
   return (
-    <div className="flex flex-col gap-4 pb-28">
+    <div className="flex flex-col gap-4">
       {offers.map((offer, index) => (
         <OfferCard key={offer.id} offer={offer} selection={selection} onSelect={setSelection} isBestMatch={index === 0} />
       ))}
 
-      {/* Na mobilnom stoji iznad BottomNavigation (visina ~81px) */}
-      <div className="fixed inset-x-0 bottom-[calc(81px+env(safe-area-inset-bottom))] z-40 bg-gradient-to-t from-[var(--cream)] via-[var(--cream)] to-transparent px-5 pb-3 pt-8 md:bottom-0 md:pb-[calc(16px+env(safe-area-inset-bottom))]">
-        <div className="mx-auto max-w-[640px]">
+      {/* Sticky (ne fixed): lepi se iznad donjeg menija (~72px) samo dok je lista na ekranu, pa ne prekriva ostatak stranice */}
+      <div className="sticky bottom-[calc(76px+env(safe-area-inset-bottom))] z-30 -mx-1 rounded-full bg-[var(--cream)] p-1 md:bottom-4">
+        <div>
           <Button
             size="lg"
             fullWidth

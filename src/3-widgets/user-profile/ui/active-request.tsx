@@ -43,15 +43,10 @@ export function ActiveRequest() {
   };
 
   return (
-    <div className="flex flex-col gap-4 rounded-[28px] border border-[var(--line)] bg-white p-5">
-      <div className="flex items-center justify-between gap-3">
-        <span className="rounded-full bg-[var(--sage-soft)] px-2.5 py-1 text-xs font-semibold text-[#33573F]">{t("badge")}</span>
-        <span
-          className={cn(
-            "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold",
-            pending ? "bg-[var(--sand)] text-[var(--teal)]" : "bg-[#FFF1DE] text-[#7A3F06]",
-          )}
-        >
+    <div className="shape-bowl relative flex flex-col gap-4 border-2 border-[var(--night)] px-5 pb-12 pt-5">
+      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <span className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--night)]">{t("badge")}</span>
+        <span className={cn("stamp", pending && "bg-[var(--sand-deep)]")}>
           {pending && <Hourglass className="size-3.5" aria-hidden="true" />}
           {pending ? t("waiting") : t("offers", { count: offers.length })}
         </span>

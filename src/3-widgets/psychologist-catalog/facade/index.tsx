@@ -32,7 +32,7 @@ export function PsychologistCatalog({ psychologists }: { psychologists: Psycholo
           action={<Button variant="secondary" size="sm" onClick={() => setFilters(INITIAL_FILTERS)}>{t("empty.reset")}</Button>}
         />
       ) : (
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {visible.map((psychologist) => (
             <li key={psychologist.slug}>
               <PsychologistCard psychologist={psychologist} />

@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/src/i18n/navigation";
 import { useStoredValue } from "@/src/6-shared/hooks";
 
-/** Zvonce sa tačkom kada ima nepročitanih obaveštenja. */
+/** Zvonce (krug sa obrisom) i žar tačka kada ima nepročitanih obaveštenja. */
 export function NotificationBell({ latest }: { latest: string }) {
   const t = useTranslations("Header");
   const [readAt] = useStoredValue<string | null>("notifications-read-at", null);
@@ -16,10 +16,10 @@ export function NotificationBell({ latest }: { latest: string }) {
     <Link
       href="/obavestenja"
       aria-label={hasUnread ? t("notificationsUnread") : t("notifications")}
-      className="relative grid size-11 place-items-center rounded-full text-[var(--teal)] transition-colors hover:bg-[var(--sand)]"
+      className="relative grid size-11 place-items-center rounded-full border-2 border-[var(--night)] text-[var(--night)] transition-colors hover:bg-[var(--night)] hover:text-[var(--cream)]"
     >
-      <Bell className="size-5" aria-hidden="true" />
-      {hasUnread && <span aria-hidden="true" className="absolute right-2.5 top-2.5 size-2.5 rounded-full border-2 border-[var(--cream)] bg-[var(--clay)]" />}
+      <Bell className="size-[18px]" aria-hidden="true" />
+      {hasUnread && <span aria-hidden="true" className="absolute -right-0.5 -top-0.5 size-3.5 rounded-full border-2 border-[var(--cream)] bg-[var(--ember)]" />}
     </Link>
   );
 }

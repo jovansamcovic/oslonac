@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Geist } from "next/font/google";
+import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -9,8 +9,9 @@ import { PageShell } from "@/src/1-app";
 import { routing } from "@/src/i18n/routing";
 import { SITE_NAME, SITE_URL } from "@/src/6-shared/config";
 
-const geist = Geist({ variable: "--font-geist", subsets: ["latin", "latin-ext"] });
-const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin", "latin-ext"] });
+// Brend v3: Bricolage Grotesque (naslovi) + Instrument Sans (tekst). Oba imaju latin-ext (č, ć, š, đ, ž).
+const instrument = Instrument_Sans({ variable: "--font-instrument", subsets: ["latin", "latin-ext"] });
+const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin", "latin-ext"], weight: ["500", "700", "800"] });
 
 const OPEN_GRAPH_LOCALES: Record<string, string> = { sr: "sr_RS", en: "en_US" };
 
@@ -57,7 +58,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={[geist.variable, fraunces.variable, "h-full"].join(" ")}>
+    <html lang={locale} className={[instrument.variable, bricolage.variable, "h-full"].join(" ")}>
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider messages={messages}>
           <PageShell>{children}</PageShell>

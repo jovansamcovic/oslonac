@@ -14,7 +14,7 @@ import { Button, buttonBase, buttonSizes, buttonVariants, Sheet } from "@/src/6-
  * Plaćena seansa: izbor termina iz slobodnih i potvrda.
  * TODO(BE): POST /bookings + plaćanje (kartica / uplatnica) pre potvrde.
  */
-export function BookPaidSession({ psychologist }: { psychologist: Psychologist }) {
+export function BookPaidSession({ psychologist, variant = "primary" }: { psychologist: Psychologist; variant?: "primary" | "secondary" }) {
   const t = useTranslations("BookPaid");
   const tFormat = useTranslations("Psychologist.format");
   const locale = useLocale();
@@ -41,7 +41,7 @@ export function BookPaidSession({ psychologist }: { psychologist: Psychologist }
 
   return (
     <>
-      <Button size="md" onClick={() => setOpen(true)} aria-haspopup="dialog">{t("open")}</Button>
+      <Button size="md" variant={variant} onClick={() => setOpen(true)} aria-haspopup="dialog">{t("open")}</Button>
       <Sheet open={open} onClose={close} title={done ? t("doneTitle") : t("title")} closeLabel={t("close")}>
         {done ? (
           <div className="flex flex-col items-center gap-4 py-4 text-center">
@@ -52,8 +52,8 @@ export function BookPaidSession({ psychologist }: { psychologist: Psychologist }
         ) : (
           <div className="flex flex-col gap-5">
             <div className="flex items-center justify-between gap-3">
-              <PsychologistMini psychologist={psychologist} />
-              <p className="shrink-0 font-semibold text-[var(--teal)]">{formatRsd(psychologist.pricePerSession, locale)}</p>
+              <div className="min-w-0 flex-1"><PsychologistMini psychologist={psychologist} /></div>
+              <p className="shrink-0 whitespace-nowrap font-semibold text-[var(--night)]">{formatRsd(psychologist.pricePerSession, locale)}</p>
             </div>
             <div role="radiogroup" aria-label={t("slots")} className="grid grid-cols-2 gap-2">
               {slots.map((slot) => {

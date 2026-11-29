@@ -1,4 +1,3 @@
-import { Trophy } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { cn } from "@/src/6-shared/lib";
@@ -7,10 +6,20 @@ import { getRank, RANK_COLORS } from "../model/rank";
 
 type RankBadgeProps = {
   freeSessions: number;
-  /** "icon" — mali pehar pored imena; "sticker" — veliki zakošen stiker na avataru; "pill" — natpis */
+  /** "icon" — mala medalja pored imena; "sticker" — velika zakošena medalja na avataru; "pill" — pečat sa nazivom */
   variant?: "icon" | "sticker" | "pill";
   className?: string;
 };
+
+/** Medalja = znak Oslonca (lopta na polukrugu) u bojama ranga. */
+function Medal({ ball, base, className }: { ball: string; base: string; className?: string }) {
+  return (
+    <svg viewBox="0 0 44 40" aria-hidden="true" className={className}>
+      <circle cx="22" cy="13" r="10" fill={ball} />
+      <path d="M2 23h40a20 17 0 0 1-40 0z" fill={base} />
+    </svg>
+  );
+}
 
 export function RankBadge({ freeSessions, variant = "icon", className }: RankBadgeProps) {
   const t = useTranslations("Rank");
@@ -22,11 +31,8 @@ export function RankBadge({ freeSessions, variant = "icon", className }: RankBad
 
   if (variant === "pill") {
     return (
-      <span
-        className={cn("inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-bold uppercase tracking-[0.08em]", className)}
-        style={{ background: colors.soft, color: colors.ink, borderColor: colors.fill }}
-      >
-        <Trophy className="size-3.5" aria-hidden="true" />
+      <span className={cn("stamp", className)} style={{ background: colors.soft, color: colors.ink }}>
+        <Medal ball={colors.fill} base={colors.ink} className="h-3.5 w-4" />
         {t(`levels.${current.id}`)}
       </span>
     );
@@ -37,10 +43,10 @@ export function RankBadge({ freeSessions, variant = "icon", className }: RankBad
       <span
         role="img"
         aria-label={label}
-        className={cn("grid size-11 -rotate-12 place-items-center rounded-full border-[3px] border-white shadow-[0_3px_8px_rgba(0,0,0,0.18)]", className)}
+        className={cn("grid size-14 -rotate-12 place-items-center rounded-full border-[3px] border-[var(--cream)]", className)}
         style={{ background: colors.soft }}
       >
-        <Trophy className="size-6" style={{ color: colors.ink, fill: colors.fill }} aria-hidden="true" />
+        <Medal ball={colors.fill} base={colors.ink} className="h-7 w-8" />
       </span>
     );
   }
@@ -50,10 +56,10 @@ export function RankBadge({ freeSessions, variant = "icon", className }: RankBad
       role="img"
       aria-label={label}
       title={label}
-      className={cn("grid size-5 shrink-0 place-items-center rounded-full border", className)}
-      style={{ background: colors.soft, borderColor: colors.fill }}
+      className={cn("grid size-5 shrink-0 place-items-center rounded-full", className)}
+      style={{ background: colors.soft }}
     >
-      <Trophy className="size-3" style={{ color: colors.ink }} aria-hidden="true" />
+      <Medal ball={colors.fill} base={colors.ink} className="h-2.5 w-3" />
     </span>
   );
 }

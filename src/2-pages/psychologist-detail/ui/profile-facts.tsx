@@ -9,7 +9,7 @@ export function ProfileFacts({ psychologist }: { psychologist: Psychologist }) {
   const tFormat = useTranslations("Psychologist.format");
 
   return (
-    <div className="grid gap-3 rounded-[28px] bg-white p-5 sm:grid-cols-2">
+    <div className="grid grid-cols-1 gap-3 rounded-[28px] border-2 border-[var(--night)] p-5 sm:grid-cols-2">
       <InfoRow icon={<Video />}>{psychologist.formats.map((format) => tFormat(format)).join(" · ")}</InfoRow>
       {psychologist.location && <InfoRow icon={<MapPin />}>{psychologist.location}</InfoRow>}
       <InfoRow icon={<Sparkles />}>{psychologist.approaches.join(", ")}</InfoRow>

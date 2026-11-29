@@ -10,12 +10,12 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-20 bg-[var(--sand)]/60 pb-28 pt-14 md:pb-14">
-      <PageContainer size="wide" className="grid gap-10 md:grid-cols-[1.2fr_1fr]">
+    <footer className="mt-20 border-t-2 border-[var(--night)] bg-[var(--sand)] pb-28 pt-14 md:pb-14 print:hidden">
+      <PageContainer size="wide" className="grid grid-cols-1 gap-10 md:grid-cols-[1.2fr_1fr]">
         <div className="flex flex-col gap-4">
           <div className="flex items-center gap-2.5">
             <LogoMark />
-            <span className="font-display text-xl text-[var(--teal)]">{SITE_NAME}</span>
+            <span className="font-display text-2xl lowercase tracking-[-0.045em] text-[var(--night)]">{SITE_NAME}</span>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-[var(--teal)]/70">{t("about", { city: CITY })}</p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-[var(--teal)]/75">

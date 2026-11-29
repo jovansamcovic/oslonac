@@ -10,7 +10,7 @@ export function VolunteerPage() {
   const t = useTranslations("VolunteerPage");
 
   return (
-    <PageContainer size="default" className="grid gap-10 py-10 sm:py-16 lg:grid-cols-[0.9fr_1.1fr]">
+    <PageContainer size="default" className="grid grid-cols-1 gap-10 py-10 sm:py-16 lg:grid-cols-[0.9fr_1.1fr]">
       <div className="flex flex-col gap-6">
         <SectionHeading as="h1" eyebrow={t("eyebrow")} title={t("title")} description={t("text")} />
         <ul className="flex flex-col gap-3">

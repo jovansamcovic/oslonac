@@ -17,11 +17,12 @@ export function CrisisLines() {
             <span className="grid size-10 shrink-0 place-items-center rounded-full bg-[var(--clay-soft)] text-[var(--clay-deep)]">
               <Phone className="size-4" aria-hidden="true" />
             </span>
+            {/* Broj je u istoj koloni kao naziv — na uskim ekranima se ne preklapa sa tekstom */}
             <span className="min-w-0 flex-1">
-              <span className="block font-medium text-[var(--teal)]">{t(`${line.id}.name`)}</span>
-              <span className="block text-xs text-[var(--teal)]/60">{t(`${line.id}.description`)} · {line.hours}</span>
+              <span className="block font-medium text-[var(--night)]">{t(`${line.id}.name`)}</span>
+              <span className="block whitespace-nowrap font-display text-xl text-[var(--night)]">{line.phone}</span>
+              <span className="block text-xs text-[var(--night)]/75">{t(`${line.id}.description`)} · {line.hours}</span>
             </span>
-            <span className="font-display text-lg text-[var(--teal)]">{line.phone}</span>
           </a>
         </li>
       ))}

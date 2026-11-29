@@ -13,12 +13,15 @@ export const RANK_LEVELS: RankLevel[] = [
   { id: "platinum", min: 100 },
 ];
 
-/** Boje stikera — puna (pehar), svetla (pozadina), tamna (tekst, ≥4.5:1 na svetloj). */
+/**
+ * Medalja ranga je znak Oslonca u bojama ranga: fill = lopta, ink = polukrug i tekst
+ * (≥ 4.5:1 na `soft` pozadini).
+ */
 export const RANK_COLORS: Record<RankId, { fill: string; soft: string; ink: string }> = {
-  bronze: { fill: "#C08457", soft: "#F6E7DA", ink: "#7A3F17" },
-  silver: { fill: "#A3AAB4", soft: "#ECEEF1", ink: "#3F4752" },
-  gold: { fill: "#D9A82B", soft: "#FBF0CC", ink: "#6B4B00" },
-  platinum: { fill: "#7FA7B5", soft: "#E3EFF3", ink: "#214652" },
+  bronze: { fill: "#D08A55", soft: "#F6E3D3", ink: "#6E3612" },
+  silver: { fill: "#9BA3B0", soft: "#E8EAEE", ink: "#363D49" },
+  gold: { fill: "#E3B23C", soft: "#FBEFC6", ink: "#5E4100" },
+  platinum: { fill: "#8FB8C6", soft: "#E1EEF2", ink: "#1D4150" },
 };
 
 export type RankProgress = {

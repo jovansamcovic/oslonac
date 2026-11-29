@@ -53,7 +53,7 @@ export function PaidSessionCatalog({ psychologists }: { psychologists: Psycholog
         {visible.map((psychologist) => {
           const content = getPsychologistContent(psychologist, locale);
           return (
-            <li key={psychologist.slug} className="flex flex-col gap-3 rounded-[28px] border border-[var(--line)] bg-white p-5">
+            <li key={psychologist.slug} className="flex flex-col gap-3 rounded-[28px] border-2 border-[var(--night)] p-5">
               <div className="flex items-start justify-between gap-3">
                 <Link href={`/psiholozi/${psychologist.slug}`} className="min-w-0 flex-1 rounded-xl focus-visible:outline-2 focus-visible:outline-[var(--clay)]">
                   <PsychologistMini psychologist={psychologist} />

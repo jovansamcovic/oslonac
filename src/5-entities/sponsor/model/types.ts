@@ -7,4 +7,6 @@ export type Sponsor = {
   background: string;
   foreground: string;
   href?: string;
+  /** Koliko razgovora je sponzor omogućio ovog meseca (fond seansi). TODO(BE): iz izveštaja fonda */
+  sessionsFunded: number;
 };

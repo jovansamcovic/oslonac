@@ -16,11 +16,11 @@ export function Chip({ selected, icon, className, children, ...props }: ChipProp
       type="button"
       aria-pressed={selected}
       className={cn(
-        "inline-flex h-10 items-center gap-2 rounded-full border px-4 text-sm transition-colors",
-        "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--clay)]",
+        "inline-flex h-11 items-center gap-2 rounded-full border-2 px-4 text-sm font-medium transition-colors",
+        "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ember)]",
         selected
-          ? "border-[var(--teal)] bg-[var(--teal)] text-[var(--cream)]"
-          : "border-[var(--line)] bg-white text-[var(--teal)] hover:border-[var(--sage-deep)]",
+          ? "border-[var(--night)] bg-[var(--night)] text-[var(--cream)]"
+          : "border-[var(--night)]/25 bg-transparent text-[var(--night)] hover:border-[var(--night)]",
         className,
       )}
       {...props}

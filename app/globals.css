@@ -1,28 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f7f3ec;
-  --foreground: #1f3a3d;
+  --background: #f4efe6;
+  --foreground: #1c1840;
 
-  /* Oslonac paleta — topla, smirena, bez "kliničke" beline */
-  --cream: #f7f3ec;
-  --sand: #ece3d5;
-  --sand-deep: #dfd2bf;
-  --line: #e2d8c8;
-  --teal: #1f3a3d;
-  --teal-deep: #142a2c;
-  --sage: #8fb39c;
-  --sage-soft: #dde9df;
-  --sage-deep: #4e7a64;
-  --clay: #d9825e;
-  --clay-soft: #f6dfd3;
-  --clay-deep: #a9502f;
-  --sky: #dfeaea;
+  /*
+   * Oslonac brend (v3): Noć · Žar · Lipa · Jorgovan na „kreč“ podlozi.
+   * Stari nazivi promenljivih su zadržani da se ne bi menjale sve komponente:
+   * teal = Noć (tekst, tamne površine), clay = Žar (glavna akcija), sage = Lipa.
+   */
+  --night: #1c1840;
+  --ember: #ff5b35;
+  --lime: #d8f36a;
+  --lilac: #cfc4f7;
+
+  --cream: #f4efe6;
+  --sand: #eae2d3;
+  --sand-deep: #ddd2bf;
+  --line: #d6ccba;
+  --teal: #1c1840;
+  --teal-deep: #110e2b;
+  --sage: #d8f36a;
+  --sage-soft: #edf8c4;
+  --sage-deep: #1c1840;
+  --clay: #ff5b35;
+  --clay-soft: #ffe2d8;
+  --clay-deep: #b3361a;
+  --sky: #e6e0fb;
 }
 
 @theme inline {
-  --font-display: var(--font-fraunces), Georgia, serif;
-  --font-sans: var(--font-geist), system-ui, sans-serif;
+  --font-display: var(--font-bricolage), "Arial Narrow", system-ui, sans-serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
 
   --animate-fade-in: fade-in 180ms ease-out both;
   --animate-pop-in: pop-in 260ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
@@ -45,17 +54,58 @@
 
 html {
   min-height: 100%;
+  overflow-x: clip;
   scroll-behavior: smooth;
   background: var(--background);
 }
 
 body {
   min-height: 100%;
+  overflow-x: clip;
   margin: 0;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+/* Naslovno pismo je uvek „glasno“: zbijeno i debelo. */
+.font-display {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+@layer components {
+  /* Luk — ljudi i slike stoje u luku */
+  .shape-arch {
+    border-radius: 999px 999px 12px 12px;
+  }
+  /* Luk za široke površine (naslovne slike objava) */
+  .shape-arch-wide {
+    border-radius: 50% 50% 24px 24px / 34% 34% 24px 24px;
+  }
+  /* Činija — kartice i zaglavlja se završavaju zaobljenim dnom */
+  .shape-bowl {
+    border-radius: 28px 28px 50% 50% / 28px 28px 56px 56px;
+  }
+  /* Pečat — zakošena nalepnica za ono što je besplatno, novo ili tvoje */
+  .stamp {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    transform: rotate(-6deg);
+    border-radius: 6px;
+    padding: 0.3rem 0.6rem;
+    background: var(--lime);
+    color: var(--night);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    line-height: 1;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
 }
 
 ::selection {

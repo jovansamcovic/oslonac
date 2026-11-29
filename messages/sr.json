@@ -262,7 +262,8 @@
       "gathering": "Skupljamo zainteresovane",
       "forming": "Grupa se formira",
       "scheduled": "Zakazano"
-    }
+    },
+    "interestedFull": "{count} zainteresovanih — dovoljno za grupu"
   },
   "GroupBoard": {
     "filterLabel": "Filter grupa",
@@ -309,11 +310,12 @@
       "edit": "Izmeni zahtev"
     },
     "sent": {
-      "title": "Zahtev je poslat",
+      "title": "Tu smo. Zahtev je poslat.",
       "text": "Čekamo da se javi psiholog čije se iskustvo poklapa sa tvojim temama. Dobićeš obaveštenje čim stigne predlog termina.",
       "profileHint": "Status zahteva i predloge termina pratiš na svom profilu.",
       "toProfile": "Pogledaj na profilu",
-      "toHome": "Nazad na početnu"
+      "toHome": "Nazad na početnu",
+      "stamp": "Poslato"
     }
   },
   "HomePage": {
@@ -333,7 +335,8 @@
       "text": "Predloži temu ili se pridruži postojećoj. Grupa se formira kada se skupi dovoljno ljudi.",
       "all": "Sve teme"
     },
-    "title": "Oslonac — objave, događaji i grupe psihologa iz Kragujevca"
+    "title": "Oslonac — objave, događaji i grupe psihologa iz Kragujevca",
+    "heading": "Šta je novo u tvom gradu"
   },
   "PsychologistsPage": {
     "eyebrow": "Psiholozi",
@@ -387,7 +390,8 @@
   },
   "Sponsor": {
     "label": "Sponzor",
-    "aria": "Sponzor: {name}"
+    "aria": "Sponzor: {name}",
+    "funded": "{name} je omogućio {count} razgovora ovog meseca"
   },
   "Rank": {
     "aria": "Rang {rank}: {count} besplatnih seansi",
@@ -399,7 +403,9 @@
     },
     "held": "{count, plural, one {održana besplatna seansa} few {održane besplatne seanse} other {održanih besplatnih seansi}}",
     "none": "Još bez ranga — prvi nivo je od 10 seansi",
-    "toNext": "{count, plural, one {Još # do ranga {rank}} few {Još # do ranga {rank}} other {Još # do ranga {rank}}}"
+    "toNext": "{count, plural, one {Još # do ranga {rank}} few {Još # do ranga {rank}} other {Još # do ranga {rank}}}",
+    "title": "Rang volontera",
+    "viaOslonac": "poklonjenih preko Oslonca"
   },
   "Feed": {
     "kinds": {
@@ -453,7 +459,7 @@
     "optional": "nije obavezno",
     "dedicationHint": "Štampa se na vaučeru. Ne piši ništa što osoba ne bi želela da drugi vide.",
     "dedicationPlaceholder": "npr. Za Maju, da ima nekog da je sasluša",
-    "submit": "Nastavi na uplatu · {total}"
+    "submit": "Na uplatu · {total}"
   },
   "GiftPayment": {
     "paid": "Uplatio/la sam",
@@ -525,12 +531,14 @@
     "start": "Pokloni seansu",
     "awaitingTitle": "Čekamo uplatu",
     "awaitingText": "Vaučer se izdaje čim uplata bude evidentirana.",
-    "toPayment": "Podaci za uplatu"
+    "toPayment": "Podaci za uplatu",
+    "headline": "Neko misli na tebe.",
+    "with": "Razgovor kod"
   },
   "ScheduleOptions": {
     "free": {
       "badge": "Besplatno",
-      "title": "Besplatna seansa",
+      "title": "Prvi razgovor",
       "text": "Pošalješ zahtev za dva minuta. Psiholozi volonteri predlažu termin, a ti biraš sa kim."
     },
     "paid": {
@@ -541,7 +549,7 @@
     "gift": {
       "badge": "Poklon",
       "title": "Pokloni seansu",
-      "text": "Platiš razgovor kod izabranog terapeuta i dobiješ vaučer koji daruješ."
+      "text": "Budi nečiji oslonac. Platiš razgovor, a oni dobiju vaučer."
     }
   },
   "PaidCatalog": {
@@ -603,7 +611,7 @@
     }
   },
   "SchedulePage": {
-    "title": "Zakaži razgovor",
+    "title": "Kako želiš da počneš?",
     "text": "Za sebe ili kao poklon nekome."
   },
   "PaidSessionPage": {
